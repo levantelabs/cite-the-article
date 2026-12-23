@@ -1,6 +1,6 @@
 """Measure the search and the answers. See evals/README.md for what the numbers do and do not show.
 
-python -m evals.run search                 how often the right paragraph is among the passages
+python -m evals.run search [dev]               how often the right paragraph is among the passages
 python -m evals.run export NAME            write the prompts that answer the questions, using NAME's searches
 python -m evals.run api NAME               run the app's own path over every question (needs a key, costs money)
 python -m evals.run grade [NAME ...]       mark the saved answers
@@ -39,21 +39,25 @@ def searches_of(name: str) -> dict:
     return json.loads((RESULTS / name / "searches.json").read_text(encoding="utf-8"))
 
 
-def measure_search():
+def measure_search(sets=("dev", "test")):
     named = sorted(p.parent.name for p in RESULTS.glob("*/searches.json"))
-    for which in ("dev", "test"):
+    for which in sets:
         questions = [q for q in pick(which) if q["in_texts"]]
         print(f"\n{which}: {len(questions)} questions with an answer in the texts")
         for how, title in (("words", "words only"), ("meaning", "meaning only"), ("both", "both")):
             row(title, [[p["id"] for p in search(q["question"], 50, how)] for q in questions], questions)
         for name in named:
             extra = searches_of(name)
-            row(f"both + rewrites by {name}",
-                [[p["id"] for p in search([q["question"], *extra[q["id"]]], 50)] for q in questions], questions)
+            row(f"as the app does it, {name}", None, questions,
+                lambda q, k, extra=extra: [p["id"] for p in find(q["question"], extra[q["id"]], k)])
 
 
-def row(title, rankings, questions):
-    hits = {k: sum(found(r[:k], q) for r, q in zip(rankings, questions)) for k in (5, PASSAGES, 30)}
+def row(title, rankings, questions, finder=None):
+    cuts = (5, PASSAGES, 30)
+    if finder:
+        hits = {k: sum(found(finder(q, k), q) for q in questions) for k in cuts}
+    else:
+        hits = {k: sum(found(r[:k], q) for r, q in zip(rankings, questions)) for k in cuts}
     print(f"  {title:34}", "  ".join(f"top {k}: {n}/{len(questions)}" for k, n in hits.items()))
 
 
@@ -86,7 +90,7 @@ def grade(name: str, which="test") -> dict:
         # What the model claimed, not what the check repaired, decides whether the citation is right.
         claimed = [p["source"] for p in raw["points"]]
         text = " ".join([raw["answer"], *(p["text"] for p in raw["points"])])
-        said = result["verdict"] in ("answered", "partly")
+        said = raw["verdict"] != "not_in_texts"
         cited = said and found(claimed, q)
         fact = all(re.search(f, text, re.I) for f in q["facts"])
         mark("answered", said, q, result["verdict"])
@@ -110,7 +114,7 @@ NAMES = {"answered": "gives an answer when there is one", "cited": "cites the ri
 def main(argv: list[str]):
     command, names = (argv or ["grade"])[0], argv[1:]
     if command == "search":
-        measure_search()
+        measure_search(names or ("dev", "test"))
     elif command == "export":
         export(names[0])
     elif command == "api":

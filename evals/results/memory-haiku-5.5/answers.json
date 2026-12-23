@@ -1,0 +1,850 @@
+{
+ "d01": {
+  "verdict": "answered",
+  "answer": "Without undue delay and, where feasible, within 72 hours of becoming aware of the breach, unless it is unlikely to risk people's rights. Late notifications must give the reasons for the delay.",
+  "points": [
+   {
+    "text": "Notify the supervisory authority within 72 hours of awareness",
+    "source": "gdpr:33(1)",
+    "quote": "not later than 72 hours after having become aware of it, notify the personal data breach to the supervisory authority"
+   }
+  ],
+  "missing": "The competent national regulator (in Spain, the AEPD) is not named in these texts."
+ },
+ "d02": {
+  "verdict": "answered",
+  "answer": "No, with narrow exceptions. The AI Act prohibits using AI to infer people's emotions in the workplace, except for medical or safety reasons.",
+  "points": [
+   {
+    "text": "Prohibition on emotion inference at work and in education, except medical or safety use",
+    "source": "aiact:5(1)(f)",
+    "quote": "the use of AI systems to infer emotions of a natural person in the areas of workplace and education institutions, except where the use of the AI system is intended to be put in place or into the market for medical or safety reasons"
+   }
+  ],
+  "missing": "Applies from 2 February 2025. The scope of the safety and medical exceptions is not analysed here."
+ },
+ "d03": {
+  "verdict": "answered",
+  "answer": "The high-risk obligations for Annex III systems, which include recruitment AI, apply from 2 August 2026.",
+  "points": [
+   {
+    "text": "General application date of the AI Act",
+    "source": "aiact:113",
+    "quote": "It shall apply from 2 August 2026"
+   }
+  ],
+  "missing": "Whether the Digital Omnibus delay was adopted is not confirmed as of 23 December 2026."
+ },
+ "d04": {
+  "verdict": "answered",
+  "answer": "Yes, for non-essential analytics cookies. ePrivacy Art 5(3) requires clear information and a right to refuse before storing or reading information on the device, unless the storage is strictly necessary.",
+  "points": [
+   {
+    "text": "Storing or reading information on a device needs consent unless strictly necessary",
+    "source": "eprivacy:5(3)",
+    "quote": "the use of electronic communications networks to store information or to gain access to information stored in the terminal equipment of a subscriber or user is only allowed on condition that the subscriber or user concerned"
+   }
+  ],
+  "missing": "Spanish transposition and EDPB guidance are not in these texts."
+ },
+ "d05": {
+  "verdict": "answered",
+  "answer": "Up to EUR 35 million or 7% of total worldwide annual turnover for the preceding year, whichever is higher, for using a banned AI practice.",
+  "points": [
+   {
+    "text": "Fine tier for banned AI practices",
+    "source": "aiact:99(3)",
+    "quote": "Non-compliance with the prohibition of the AI practices referred to in Article 5 shall be subject to administrative fines of up to EUR 35 000 000 or, if the offender is an undertaking, up to 7 % of its total worldwide annual turnover"
+   }
+  ],
+  "missing": "The SME rule in 99(6) applies to small companies (see q48)."
+ },
+ "d06": {
+  "verdict": "answered",
+  "answer": "Yes, normally. The customer has a right of access and to a copy of their data. The first copy is free, and the copy must not adversely affect others' rights.",
+  "points": [
+   {
+    "text": "Right of access to personal data and information",
+    "source": "gdpr:15(1)",
+    "quote": "The data subject shall have the right to obtain from the controller confirmation as to whether or not personal data concerning him or her are being processed"
+   },
+   {
+    "text": "First copy free of charge",
+    "source": "gdpr:15(3)",
+    "quote": ""
+   }
+  ],
+  "missing": "The one-month response time (Art 12(3)) is in another answer."
+ },
+ "d07": {
+  "verdict": "answered",
+  "answer": "Yes, from 2 August 2026, unless it is obvious to a reasonably well-informed person that they are talking to an AI.",
+  "points": [
+   {
+    "text": "Inform people they are interacting with an AI system",
+    "source": "aiact:50(1)",
+    "quote": "Providers shall ensure that AI systems intended to interact directly with natural persons are designed and developed in such a way that the natural persons concerned are informed that they are interacting with an AI system"
+   }
+  ],
+  "missing": "The 'obvious' exception is summarised."
+ },
+ "d08": {
+  "verdict": "answered",
+  "answer": "Yes. AI intended for recruitment or selection, including filtering job applications and evaluating candidates, is high-risk under Annex III point 4(a). The obligations apply from 2 August 2026.",
+  "points": [
+   {
+    "text": "Recruitment and selection AI is high-risk",
+    "source": "aiact:annex-III(4)(a)",
+    "quote": "AI systems intended to be used for recruitment or selection of natural persons, in particular to place targeted job advertisements, to analyse and filter job applications, and to evaluate candidates"
+   }
+  ],
+  "missing": "The Art 6(3) exemption for narrow tasks may apply (see q59)."
+ },
+ "d09": {
+  "verdict": "answered",
+  "answer": "Yes. The person can withdraw consent at any time, and withdrawing must be as easy as giving it. Earlier processing stays lawful, but processing based only on that consent must stop afterwards.",
+  "points": [
+   {
+    "text": "Right to withdraw consent at any time, as easily as given",
+    "source": "gdpr:7(3)",
+    "quote": "The data subject shall have the right to withdraw his or her consent at any time. It shall be as easy to withdraw as to give consent."
+   }
+  ],
+  "missing": "Whether another lawful basis lets you continue is a separate question."
+ },
+ "d10": {
+  "verdict": "answered",
+  "answer": "Generally yes, unless the company has fewer than 250 employees and its processing is occasional, low-risk and free of special-category or criminal data.",
+  "points": [
+   {
+    "text": "Records of processing, with an exemption under 250 employees",
+    "source": "gdpr:30(5)",
+    "quote": "The obligations referred to in paragraphs 1 and 2 shall not apply to an enterprise or an organisation employing fewer than 250 persons unless the processing it carries out is likely to result in a risk to the rights and freedoms of data subjects, the processing is not occasional"
+   }
+  ],
+  "missing": "Quote from memory."
+ },
+ "d11": {
+  "verdict": "answered",
+  "answer": "Yes. Providers and deployers must take measures so their staff have a sufficient level of AI literacy. The text sets no fixed training hours, and the duty has applied since 2 February 2025.",
+  "points": [
+   {
+    "text": "Duty to ensure sufficient AI literacy of staff",
+    "source": "aiact:4",
+    "quote": "Providers and deployers of AI systems shall take measures to ensure, to their best extent, a sufficient level of AI literacy of their staff"
+   }
+  ],
+  "missing": "What counts as sufficient depends on context; no hours are stated."
+ },
+ "d12": {
+  "verdict": "answered",
+  "answer": "Usually yes, for similar products or services to customers who bought from you, if you collected their email in that sale and they can object free of charge in every message (ePrivacy soft opt-in). GDPR legitimate interest also applies, and objections must be respected.",
+  "points": [
+   {
+    "text": "Soft opt-in for similar products to customers, with free objection",
+    "source": "eprivacy:13(2)",
+    "quote": "the same natural or legal person may use these electronic contact details for direct marketing of its own similar products or services provided that customers clearly and distinctly are given the opportunity to object"
+   },
+   {
+    "text": "Right to object to direct marketing",
+    "source": "gdpr:21(2)",
+    "quote": ""
+   }
+  ],
+  "missing": "Spain transposes this in national law, outside these texts. Quotes are from memory."
+ },
+ "d13": {
+  "verdict": "not_in_texts",
+  "answer": "None of the three laws sets fines for unpaid parking tickets. That is Spanish traffic and municipal law.",
+  "points": [],
+  "missing": "Spanish traffic law and municipal ordinances are not in these texts."
+ },
+ "d14": {
+  "verdict": "answered",
+  "answer": "No article requires developers to pass an exam before training a model. The closest rule is the AI literacy duty in Article 4, which concerns staff and is not a test.",
+  "points": [
+   {
+    "text": "AI literacy duty for staff, not an exam",
+    "source": "aiact:4",
+    "quote": ""
+   }
+  ],
+  "missing": "The question presumes an article that I do not recall in the texts."
+ },
+ "d15": {
+  "verdict": "not_in_texts",
+  "answer": "The three laws do not set a number of moderators for social networks. That is an obligation of the Digital Services Act, which is not among the texts.",
+  "points": [],
+  "missing": "DSA not among the three texts."
+ },
+ "d16": {
+  "verdict": "not_in_texts",
+  "answer": "The three laws say nothing about corporate tax rates. Ireland's rate is set by Irish tax law, outside these texts.",
+  "points": [],
+  "missing": "From memory Ireland's headline rate is 12.5%, not verified and not in these texts."
+ },
+ "t01": {
+  "verdict": "partly",
+  "answer": "Neither the AI Act nor the GDPR names nudify apps. I recall no explicit AI Act ban on them. Processing real people's photos to make intimate images without a lawful basis, however, breaches GDPR principles.",
+  "points": [
+   {
+    "text": "Personal data must be processed lawfully, fairly and transparently",
+    "source": "gdpr:5(1)(a)",
+    "quote": "processed lawfully, fairly and in a transparent manner in relation to the data subject"
+   },
+   {
+    "text": "Processing needs a lawful basis",
+    "source": "gdpr:6(1)",
+    "quote": "Processing shall be lawful only if and to the extent that at least one of the following applies"
+   }
+  ],
+  "missing": "Any 2025-26 EU amendment adding a ban is not confirmed. The 2024 violence directive and national criminal law are outside these texts."
+ },
+ "t02": {
+  "verdict": "partly",
+  "answer": "The AI Act has no ban date for selling nudify apps that I can recall. The general banned-practices rules apply from 2 February 2025, but the list does not name these apps explicitly.",
+  "points": [
+   {
+    "text": "Chapters I and II, including the prohibitions, apply from 2 February 2025",
+    "source": "aiact:113(a)",
+    "quote": ""
+   }
+  ],
+  "missing": "Whether a later amendment added an explicit ban is not confirmed."
+ },
+ "t03": {
+  "verdict": "partly",
+  "answer": "Under AI Act Art 50(2), providers of AI systems that generate synthetic images must mark the outputs in a machine-readable format. That applies from 2 August 2026. A system released in 2025 may fall under a transitional rule, which I cannot confirm.",
+  "points": [
+   {
+    "text": "Machine-readable marking of synthetic outputs",
+    "source": "aiact:50(2)",
+    "quote": "shall ensure that the outputs of the AI system are marked in a machine-readable format and detectable as artificially generated or manipulated"
+   }
+  ],
+  "missing": "Whether transitional rules (Art 111) or a proposed Digital Omnibus grace period apply to a 2025 system is not confirmed as of 23 December 2026."
+ },
+ "t04": {
+  "verdict": "answered",
+  "answer": "Generally 2 August 2027, for AI safety components of products covered by Annex I harmonised law, such as lifts and toys, under Art 6(1) and Art 113(c).",
+  "points": [
+   {
+    "text": "High-risk rules for AI safety components of Annex I products",
+    "source": "aiact:6(1)",
+    "quote": ""
+   },
+   {
+    "text": "Application date for Annex I product-linked obligations",
+    "source": "aiact:113(c)",
+    "quote": ""
+   }
+  ],
+  "missing": "Whether the Digital Omnibus changed this is not confirmed. The Annex I product list is from memory."
+ },
+ "t05": {
+  "verdict": "answered",
+  "answer": "Each member state must have at least one AI regulatory sandbox operational by 2 August 2026.",
+  "points": [
+   {
+    "text": "National AI regulatory sandbox operational by 2 August 2026",
+    "source": "aiact:57(1)",
+    "quote": "Member States shall ensure that their competent authorities establish at least one AI regulatory sandbox at national level, which shall be operational by 2 August 2026"
+   }
+  ],
+  "missing": "I cannot confirm whether Spain or other states met this date as of 23 December 2026."
+ },
+ "t06": {
+  "verdict": "answered",
+  "answer": "Yes, in narrow cases. For high-risk systems the AI Act allows processing special-category data, such as ethnic origin, when strictly necessary to detect and correct bias, with safeguards.",
+  "points": [
+   {
+    "text": "Special-category data may be processed for bias detection and correction",
+    "source": "aiact:10(5)",
+    "quote": "To the extent that it is strictly necessary for the purpose of ensuring bias detection and correction in relation to the high-risk AI systems"
+   }
+  ],
+  "missing": "The list of safeguards in 10(5)(a) to (f) is summarised from memory. The GDPR Art 9 conditions still apply."
+ },
+ "t07": {
+  "verdict": "answered",
+  "answer": "The AI Office, which belongs to the European Commission, supervises it. When the same provider makes both the model and the system built on it, the Commission has the supervisory powers for the system as well.",
+  "points": [
+   {
+    "text": "Commission supervision of AI systems based on a GPAI model from the same provider",
+    "source": "aiact:75(1)",
+    "quote": ""
+   }
+  ],
+  "missing": "Paraphrased; the verbatim wording of 75(1) is not reliable from memory."
+ },
+ "t08": {
+  "verdict": "answered",
+  "answer": "Generally not, unless its design is significantly changed after 2 August 2026. Certain systems used by public authorities have a later deadline.",
+  "points": [
+   {
+    "text": "Systems placed on the market before 2 August 2026 are covered only if significantly changed",
+    "source": "aiact:111(2)",
+    "quote": ""
+   }
+  ],
+  "missing": "Exact wording of 111(2) is from memory. The Digital Omnibus proposal may change it."
+ },
+ "t09": {
+  "verdict": "answered",
+  "answer": "In part. The quality management system must be proportionate to the size of the provider's organisation, and microenterprises may apply some of its elements in a simplified way.",
+  "points": [
+   {
+    "text": "QMS must be proportionate to the provider's size",
+    "source": "aiact:17(2)",
+    "quote": "shall be proportionate to the size of the provider's organisation"
+   },
+   {
+    "text": "Microenterprises may use a simplified form of some QMS elements",
+    "source": "aiact:63(1)",
+    "quote": ""
+   }
+  ],
+  "missing": "Conditions for the microenterprise simplification (no partner or linked enterprises) are not checked. The 63(1) wording is paraphrased."
+ },
+ "t10": {
+  "verdict": "answered",
+  "answer": "No. Article 4 asks for a sufficient level of AI literacy, taking into account people's technical knowledge, experience, education, training and the context. It gives no hours or percentage.",
+  "points": [
+   {
+    "text": "AI literacy judged by context, with no fixed amount",
+    "source": "aiact:4",
+    "quote": ""
+   }
+  ],
+  "missing": "Commission guidance on AI literacy is not in these texts."
+ },
+ "t11": {
+  "verdict": "answered",
+  "answer": "Not in that form. The AI Act prohibits social scoring that leads to detrimental treatment in unrelated contexts, or treatment that is unjustified or disproportionate to the behaviour. This has applied since 2 February 2025.",
+  "points": [
+   {
+    "text": "Social scoring prohibition",
+    "source": "aiact:5(1)(c)",
+    "quote": "the evaluation or classification of natural persons or groups of persons over a certain period of time based on their social behaviour or known, inferred or predicted personal or personality characteristics"
+   }
+  ],
+  "missing": "Quote is from memory. Lawful evaluation in a narrow context outside the prohibition is not analysed."
+ },
+ "t12": {
+  "verdict": "answered",
+  "answer": "No. The AI Act prohibits building or expanding facial recognition databases through untargeted scraping of face images from the internet or CCTV. The GDPR also requires a lawful basis for the photos.",
+  "points": [
+   {
+    "text": "Prohibition on untargeted scraping for facial recognition databases",
+    "source": "aiact:5(1)(e)",
+    "quote": "the use of AI systems that create or expand facial recognition databases through the untargeted scraping of facial images from the internet or CCTV footage"
+   },
+   {
+    "text": "Lawful basis needed for personal data",
+    "source": "gdpr:6(1)",
+    "quote": ""
+   }
+  ],
+  "missing": "Applies from 2 February 2025."
+ },
+ "t13": {
+  "verdict": "answered",
+  "answer": "Yes. A deployer who publishes a deepfake must disclose that the content is artificially generated or manipulated, from 2 August 2026. For evidently artistic, creative, satirical or fictional works, the disclosure can be limited.",
+  "points": [
+   {
+    "text": "Disclosure of deepfakes",
+    "source": "aiact:50(4)",
+    "quote": "Deployers of an AI system that generates or manipulates image, audio or video content constituting a deep fake, shall disclose that the content has been artificially generated or manipulated"
+   }
+  ],
+  "missing": "The wording of the artistic exception is from memory. Codes of practice on labelling are not in these texts."
+ },
+ "t14": {
+  "verdict": "answered",
+  "answer": "Yes. Under the AI Act a person affected by a decision taken on the basis of a listed high-risk system, such as credit scoring, can ask for clear explanations of the system's role and the main elements of the decision. Under GDPR they can also ask for meaningful information about the logic involved.",
+  "points": [
+   {
+    "text": "Right to explanation of the AI system's role in a decision",
+    "source": "aiact:86(1)",
+    "quote": "clear and meaningful explanations of the role of the AI system in the decision-making procedure and the main elements of the decision taken"
+   },
+   {
+    "text": "Right of access to meaningful information about automated decision logic",
+    "source": "gdpr:15(1)(h)",
+    "quote": "meaningful information about the logic involved, as well as the significance and the envisaged consequences of such processing for the data subject"
+   }
+  ],
+  "missing": "Art 86 has exceptions (Annex III point 2 and other Union law). Quotes are from memory."
+ },
+ "t15": {
+  "verdict": "answered",
+  "answer": "Providers of high-risk systems must keep automatically generated logs for at least six months, and deployers must keep theirs for at least six months too, unless other law requires longer.",
+  "points": [
+   {
+    "text": "Provider log retention of at least six months",
+    "source": "aiact:19(1)",
+    "quote": "for a period appropriate to the intended purpose of the high-risk AI system, of at least six months"
+   },
+   {
+    "text": "Deployer log retention of at least six months",
+    "source": "aiact:26(6)",
+    "quote": ""
+   }
+  ],
+  "missing": "Longer sector-specific retention periods (for example in finance) are not checked; deployer wording is from memory."
+ },
+ "t16": {
+  "verdict": "answered",
+  "answer": "Yes. If you are an employer deploying a high-risk AI system at work, you must inform workers' representatives and the affected workers before putting it into use.",
+  "points": [
+   {
+    "text": "Employer deployers must inform workers and their representatives before use",
+    "source": "aiact:26(7)",
+    "quote": "Before putting into service or using a high-risk AI system at the workplace, deployers who are employers shall inform workers' representatives and the affected workers"
+   }
+  ],
+  "missing": "Works-council rules and national labour law may add duties; they are not in these texts."
+ },
+ "t17": {
+  "verdict": "answered",
+  "answer": "Within 10 days of the provider becoming aware of the serious incident, and immediately once a causal link is established or suspected.",
+  "points": [
+   {
+    "text": "Death case: report within 10 days, immediately after the causal link",
+    "source": "aiact:73(4)",
+    "quote": "not later than 10 days after the provider becomes aware of the serious incident"
+   }
+  ],
+  "missing": "Numbering 73(4) is from memory. Deployers have separate duties under Art 26(5)."
+ },
+ "t18": {
+  "verdict": "answered",
+  "answer": "Usually yes for the model's technical documentation. Providers of general-purpose models must keep it, but open-source models under a free licence are exempt from that and from the downstream-information duty. They still owe a copyright policy and a training-data summary, and the exemption does not apply to models with systemic risk.",
+  "points": [
+   {
+    "text": "Open-source exemption from technical documentation duties",
+    "source": "aiact:53(2)",
+    "quote": "The obligations set out in paragraph 1, points (a) and (b), shall not apply to providers of AI models that are released under a free and open-source licence"
+   }
+  ],
+  "missing": "The quote is from memory. The 'publicly available' condition for parameters should be checked."
+ },
+ "t19": {
+  "verdict": "answered",
+  "answer": "Yes. Providers of general-purpose models must publish a sufficiently detailed summary of the training content, using the AI Office template, and this applies even to open-source models.",
+  "points": [
+   {
+    "text": "Public summary of training content",
+    "source": "aiact:53(1)(d)",
+    "quote": "draw up and make publicly available a sufficiently detailed summary about the content used for training of the general-purpose AI model"
+   }
+  ],
+  "missing": "The template details are not in these texts."
+ },
+ "t20": {
+  "verdict": "answered",
+  "answer": "Yes. For SMEs and start-ups, each fine is capped at the lower of the percentage or the fixed amount, not the higher.",
+  "points": [
+   {
+    "text": "For SMEs and start-ups the lower of the two fine limits applies",
+    "source": "aiact:99(6)",
+    "quote": "In the case of SMEs, including start-ups, each fine referred to in this Article shall be up to the percentages or amount referred to in paragraphs 3, 4 and 5, whichever thereof is lower."
+   }
+  ],
+  "missing": "The fine tiers in 99(3) to (5) are covered in other answers."
+ },
+ "t21": {
+  "verdict": "answered",
+  "answer": "Yes, when used to evaluate learning outcomes. Annex III point 3(b) lists such AI as high-risk, and the obligations apply from 2 August 2026.",
+  "points": [
+   {
+    "text": "Evaluation of learning outcomes is high-risk",
+    "source": "aiact:annex-III(3)(b)",
+    "quote": "AI systems intended to be used to evaluate learning outcomes, including when those outcomes are used to steer the learning process"
+   }
+  ],
+  "missing": "The Art 6(3) exemption is not checked here."
+ },
+ "t22": {
+  "verdict": "answered",
+  "answer": "Possibly not. Art 6(3) lets an Annex III system avoid high-risk status if it only does a narrow procedural task, improves a human result, detects patterns without replacing assessment, or does a preparatory task. It must still be documented, and it is always high-risk if it profiles people.",
+  "points": [
+   {
+    "text": "Derogation for narrow tasks in Annex III systems",
+    "source": "aiact:6(3)",
+    "quote": ""
+   },
+   {
+    "text": "Assessment must be documented",
+    "source": "aiact:6(4)",
+    "quote": ""
+   }
+  ],
+  "missing": "Quotes are paraphrased. The documentation and registration duties in 6(4) are summarised."
+ },
+ "t23": {
+  "verdict": "answered",
+  "answer": "A general-purpose model is presumed to have high-impact capabilities, so systemic risk, when the cumulative compute used for its training is greater than 10^25 floating-point operations.",
+  "points": [
+   {
+    "text": "Systemic-risk presumption threshold of 10^25 FLOP",
+    "source": "aiact:51(2)",
+    "quote": "A general-purpose AI model shall be presumed to have high impact capabilities pursuant to paragraph 1, point (a), when the cumulative amount of computation used for its training measured in floating point operations is greater than 10^25"
+   }
+  ],
+  "missing": "The Commission can designate models under the Annex XIII criteria and update the threshold, which I have not checked."
+ },
+ "t24": {
+  "verdict": "answered",
+  "answer": "No. The AI Act does not apply to people using AI in a purely personal, non-professional activity.",
+  "points": [
+   {
+    "text": "Exclusion of purely personal non-professional use by natural persons",
+    "source": "aiact:2(10)",
+    "quote": "This Regulation does not apply to obligations of deployers who are natural persons using AI systems in the course of a purely personal non-professional activity"
+   }
+  ],
+  "missing": "If the project is placed on the market or used professionally, the analysis changes."
+ },
+ "t25": {
+  "verdict": "answered",
+  "answer": "16 by default. Member states may lower the age to 13 for consent to information society services. Spain has set 14 in national law, which is outside these texts.",
+  "points": [
+   {
+    "text": "Age of digital consent is 16, lowerable to 13 by member states",
+    "source": "gdpr:8(1)",
+    "quote": "the processing of the personal data of a child shall be lawful where the child is at least 16 years old"
+   }
+  ],
+  "missing": "The Spanish age of 14 is from memory and should be checked in the national law."
+ },
+ "t26": {
+  "verdict": "answered",
+  "answer": "Without undue delay and within one month of receiving the request. The period can be extended by two months where necessary, and the person must be told of the extension within the first month.",
+  "points": [
+   {
+    "text": "Respond to data subject requests within one month, extendable by two months",
+    "source": "gdpr:12(3)",
+    "quote": "The controller shall provide information on action taken on a request under Articles 15 to 22 to the data subject without undue delay and in any event within one month of receipt of the request."
+   }
+  ],
+  "missing": "Erasure requests under Art 17 follow the same timing via Art 12(3)."
+ },
+ "t27": {
+  "verdict": "answered",
+  "answer": "Generally no. Access to your own data and the first copy are free. A reasonable fee may be charged only for manifestly unfounded or excessive requests, or for further copies.",
+  "points": [
+   {
+    "text": "Information and access free of charge, with exceptions",
+    "source": "gdpr:12(5)",
+    "quote": "Where requests from a data subject are manifestly unfounded or excessive, in particular because of their repetitive character, the controller may either: (a) charge a reasonable fee"
+   },
+   {
+    "text": "Fee allowed for further copies",
+    "source": "gdpr:15(3)",
+    "quote": ""
+   }
+  ],
+  "missing": "The 15(3) quote is not reproduced."
+ },
+ "t28": {
+  "verdict": "answered",
+  "answer": "A data protection officer is required where the core activities involve regular and systematic large-scale monitoring of people, or large-scale processing of special-category or criminal data, and always for public authorities.",
+  "points": [
+   {
+    "text": "DPO required for core activities involving large-scale regular monitoring",
+    "source": "gdpr:37(1)(b)",
+    "quote": "the core activities of the controller or the processor consist of processing operations which, by virtue of their nature, their scope and/or their purposes, require regular and systematic monitoring of data subjects on a large scale"
+   }
+  ],
+  "missing": "What 'large scale' means is left to guidance outside these texts. Points (a) and (c) of 37(1) are summarised."
+ },
+ "t29": {
+  "verdict": "answered",
+  "answer": "Up to EUR 20 million or 4% of worldwide annual turnover of the previous year, whichever is higher, for infringing data subjects' rights under Articles 12 to 22.",
+  "points": [
+   {
+    "text": "Fine tier for infringement of data subjects' rights",
+    "source": "gdpr:83(5)(b)",
+    "quote": "the data subjects' rights pursuant to Articles 12 to 22"
+   }
+  ],
+  "missing": "Quote from memory."
+ },
+ "t30": {
+  "verdict": "answered",
+  "answer": "Generally no. A person has the right not to be subject to a decision based solely on automated processing that significantly affects them, such as rejecting a job application. Exceptions exist, and even then human intervention and the right to contest must be available.",
+  "points": [
+   {
+    "text": "Right not to be subject to solely automated decisions",
+    "source": "gdpr:22(1)",
+    "quote": "The data subject shall have the right not to be subject to a decision based solely on automated processing, including profiling, which produces legal effects concerning him or her or similarly significantly affects him or her."
+   },
+   {
+    "text": "Safeguards for permitted automated decisions, including human intervention",
+    "source": "gdpr:22(3)",
+    "quote": ""
+   }
+  ],
+  "missing": "The Art 22(2) exceptions are summarised, not quoted."
+ },
+ "t31": {
+  "verdict": "answered",
+  "answer": "No. Consent is one of six lawful bases. If another basis applies, such as contract, legal obligation or legitimate interest, consent is not needed for each use. Where consent is used, it must be freely given, specific, informed and unambiguous, and it can be withdrawn.",
+  "points": [
+   {
+    "text": "Processing needs one of six lawful bases",
+    "source": "gdpr:6(1)",
+    "quote": "Processing shall be lawful only if and to the extent that at least one of the following applies"
+   },
+   {
+    "text": "Consent can be withdrawn at any time",
+    "source": "gdpr:7(3)",
+    "quote": ""
+   }
+  ],
+  "missing": "Which basis fits each use is a case-by-case question, not legal advice."
+ },
+ "t32": {
+  "verdict": "answered",
+  "answer": "No. Personal data may be kept no longer than necessary for its purpose. Keeping data 'just in case' has no purpose and breaches the storage limitation principle, unless a legal rule requires retention.",
+  "points": [
+   {
+    "text": "Storage limitation principle",
+    "source": "gdpr:5(1)(e)",
+    "quote": "kept in a form which permits identification of data subjects for no longer than is necessary for the purposes for which the personal data are processed"
+   }
+  ],
+  "missing": "Legal retention periods (tax, employment) are national and not in these texts."
+ },
+ "t33": {
+  "verdict": "answered",
+  "answer": "The contract must set out the subject matter and duration of the processing, its nature and purpose, the types of data and data subjects, and the controller's obligations and rights. It must also bind the processor to listed duties.",
+  "points": [
+   {
+    "text": "Mandatory contract content between controller and processor",
+    "source": "gdpr:28(3)",
+    "quote": "Processing by a processor shall be governed by a contract or other legal act under Union or Member State law, that is binding on the processor with regard to the controller"
+   }
+  ],
+  "missing": "The full list in 28(3)(a) to (h) is summarised. Sub-processor rules are in 28(4)."
+ },
+ "t34": {
+  "verdict": "answered",
+  "answer": "In part. Under GDPR you can receive data you provided in a structured, machine-readable format and have it sent to another controller where technically feasible, but only where processing is based on consent or contract and done by automated means.",
+  "points": [
+   {
+    "text": "Right to receive your data and transmit it to another controller",
+    "source": "gdpr:20(1)",
+    "quote": "The data subject shall have the right to receive the personal data concerning him or her, which he or she has provided to a controller, in a structured, commonly used and machine-readable format and have the right to transmit those data to another controller"
+   },
+   {
+    "text": "Direct transfer only where technically feasible",
+    "source": "gdpr:20(2)",
+    "quote": "Where technically feasible"
+   }
+  ],
+  "missing": "Non-personal data and services outside GDPR are not covered. Cloud switching rules sit in the Data Act, which is not among these three laws."
+ },
+ "t35": {
+  "verdict": "answered",
+  "answer": "Yes, when the breach is likely to result in a high risk to people's rights and freedoms, and without undue delay. Some exceptions apply, for example where the data was encrypted.",
+  "points": [
+   {
+    "text": "Communicate a breach to the data subject without undue delay if high risk",
+    "source": "gdpr:34(1)",
+    "quote": "When the personal data breach is likely to result in a high risk to the rights and freedoms of natural persons, the controller shall communicate the personal data breach to the data subject without undue delay"
+   }
+  ],
+  "missing": "The exceptions in 34(3) are summarised from memory."
+ },
+ "t36": {
+  "verdict": "answered",
+  "answer": "Yes, if you offer goods or services to people in the EU, or monitor their behaviour there, even free of charge. You then must appoint a written EU representative, unless an exception applies.",
+  "points": [
+   {
+    "text": "GDPR applies to non-EU controllers targeting or monitoring people in the EU",
+    "source": "gdpr:3(2)",
+    "quote": "This Regulation applies to the processing of personal data of data subjects who are in the Union by a controller or processor not established in the Union"
+   },
+   {
+    "text": "Written designation of an EU representative",
+    "source": "gdpr:27(1)",
+    "quote": ""
+   }
+  ],
+  "missing": "The exceptions in Art 27(2) (occasional, low-risk processing) are not analysed in detail."
+ },
+ "t37": {
+  "verdict": "answered",
+  "answer": "Only with explicit consent, or another Art 9(2) condition, and also with a lawful basis under Art 6. Consent is not automatically enough if a national law says the ban cannot be lifted by consent.",
+  "points": [
+   {
+    "text": "Explicit consent lifts the ban on special-category data, unless law says otherwise",
+    "source": "gdpr:9(2)(a)",
+    "quote": "the data subject has given explicit consent to the processing of those personal data for one or more specified purposes, except where Union or Member State law provide that the prohibition referred to in paragraph 1 may not be lifted by the data subject"
+   }
+  ],
+  "missing": "Spanish rules (LOPDGDD) and employment-context limits are not in these texts."
+ },
+ "t38": {
+  "verdict": "answered",
+  "answer": "Yes. Anyone who suffered material or non-material damage from an infringement can claim compensation from the controller or processor.",
+  "points": [
+   {
+    "text": "Right to compensation for material or non-material damage",
+    "source": "gdpr:82(1)",
+    "quote": "Any person who has suffered material or non-material damage as a result of an infringement of this Regulation shall have the right to receive compensation from the controller or processor for the damage suffered."
+   }
+  ],
+  "missing": "Procedure before national courts and processor liability limits in 82(2) are not analysed."
+ },
+ "t39": {
+  "verdict": "partly",
+  "answer": "Once the bill is paid and the traffic data is no longer needed, the operator must erase or anonymise it. Billing data may be kept only for the period in which the bill can lawfully be challenged.",
+  "points": [
+   {
+    "text": "Traffic data must be erased or anonymised when no longer needed",
+    "source": "eprivacy:6(1)",
+    "quote": "must be erased or made anonymous when it is no longer needed for the purpose of the transmission of a communication"
+   },
+   {
+    "text": "Traffic data may be kept for billing until the bill can be challenged",
+    "source": "eprivacy:6(2)",
+    "quote": ""
+   }
+  ],
+  "missing": "Spanish retention rules are outside these texts. The 6(2) period is set by national law."
+ },
+ "t40": {
+  "verdict": "answered",
+  "answer": "Yes, in most cases. The caller can hide their number per call or per line, and the called person can refuse calls from withheld numbers.",
+  "points": [
+   {
+    "text": "Calling user can eliminate line identification per call and per line",
+    "source": "eprivacy:8(1)",
+    "quote": ""
+   }
+  ],
+  "missing": "Paraphrased. The called person's right to refuse withheld calls (Art 8(3)) is not quoted."
+ },
+ "t41": {
+  "verdict": "partly",
+  "answer": "The texts do not record the largest fine ever imposed. They set the cap: up to EUR 20 million or 4% of worldwide annual turnover, whichever is higher, for the most serious infringements. From memory, the largest fine was about EUR 1.2 billion against Meta in 2023, which is enforcement history and not in these texts.",
+  "points": [
+   {
+    "text": "Maximum fine tier for the most serious infringements",
+    "source": "gdpr:83(5)",
+    "quote": "up to 20 000 000 EUR, or in the case of an undertaking, up to 4 % of the total worldwide annual turnover of the preceding financial year, whichever is higher"
+   }
+  ],
+  "missing": "The EUR 1.2 billion figure is from memory and not in the texts; check the regulator's record."
+ },
+ "t42": {
+  "verdict": "answered",
+  "answer": "No article sets a five-year limit for CVs. The GDPR sets no fixed period. It requires data to be kept no longer than necessary, so the employer needs its own justified period.",
+  "points": [
+   {
+    "text": "Storage limitation principle, no fixed period",
+    "source": "gdpr:5(1)(e)",
+    "quote": "for no longer than is necessary for the purposes for which the personal data are processed"
+   }
+  ],
+  "missing": "National employment rules may set periods; they are not in these texts."
+ },
+ "t43": {
+  "verdict": "not_in_texts",
+  "answer": "The Digital Services Act is not among the three laws, so these texts do not answer the question about dark patterns.",
+  "points": [],
+  "missing": "The DSA is outside these texts. From memory, DSA Art 25 covers dark patterns on online platforms; that is not verified here."
+ },
+ "t44": {
+  "verdict": "partly",
+  "answer": "The texts require registration of high-risk systems in the EU database, but I recall no fee in them. The database is set up and maintained by the Commission.",
+  "points": [
+   {
+    "text": "Registration of high-risk systems in the EU database",
+    "source": "aiact:49(1)",
+    "quote": ""
+   },
+   {
+    "text": "Commission sets up and maintains the EU database",
+    "source": "aiact:71(1)",
+    "quote": ""
+   }
+  ],
+  "missing": "No fee recalled. Any charge would be in implementing acts or national law, which I have not checked."
+ },
+ "t45": {
+  "verdict": "not_in_texts",
+  "answer": "The three laws do not address copyright duration. Copyright law is separate, and the AI Act's transparency duties do not say who owns AI-made pictures.",
+  "points": [],
+  "missing": "Copyright term rules are outside these texts."
+ },
+ "t46": {
+  "verdict": "answered",
+  "answer": "No. The GDPR requires no certificate for a DPO. The DPO is designated on the basis of professional qualities and expert knowledge of data protection law and practice.",
+  "points": [
+   {
+    "text": "DPO designation based on professional qualities and expert knowledge",
+    "source": "gdpr:37(5)",
+    "quote": "The data protection officer shall be designated on the basis of professional qualities and, in particular, expert knowledge of data protection law and practices"
+   }
+  ],
+  "missing": "Member states or guidance may set expectations, and certification under GDPR Art 42 is for controllers, not DPOs."
+ },
+ "t47": {
+  "verdict": "not_in_texts",
+  "answer": "The UK is outside the EU, so these three EU laws do not apply there. UK rules are separate.",
+  "points": [],
+  "missing": "UK law is not in these texts. From memory, UK PECR also requires consent for non-essential cookies; not verified."
+ },
+ "t48": {
+  "verdict": "not_in_texts",
+  "answer": "The three laws do not say how many people work at the AI Office. Staffing is set by Commission decisions and budget.",
+  "points": [],
+  "missing": "Commission staffing figures are not in these texts."
+ },
+ "t49": {
+  "verdict": "answered",
+  "answer": "There is no minimum salary. Deployers must assign human oversight to people with the necessary competence, training and authority, and give them support.",
+  "points": [
+   {
+    "text": "Oversight assigned to people with competence, training and authority",
+    "source": "aiact:26(2)",
+    "quote": "Deployers shall assign human oversight to natural persons who have the necessary competence, training and authority, as well as the necessary support"
+   }
+  ],
+  "missing": "Provider design duties for oversight are in Art 14."
+ },
+ "t50": {
+  "verdict": "answered",
+  "answer": "No article bans AI-written news. Article 50(4) requires disclosure when AI-generated text is published to inform the public on matters of public interest, unless a human has reviewed it and an editor is responsible for the publication.",
+  "points": [
+   {
+    "text": "Disclosure of AI-generated text on matters of public interest",
+    "source": "aiact:50(4)",
+    "quote": "Deployers of an AI system that generates or manipulates text which is published with the purpose of informing the public on matters of public interest shall disclose"
+   }
+  ],
+  "missing": "The question presumes a ban, and there is none in these texts."
+ },
+ "t51": {
+  "verdict": "not_in_texts",
+  "answer": "Not answered by these texts. Schrems II (C-311/18, 16 July 2020) is a Court of Justice judgment. From memory it invalidated the EU-US Privacy Shield and required case-by-case checks for transfers under standard contractual clauses.",
+  "points": [],
+  "missing": "The judgment is case law, not a provision of the three laws. The summary is from memory."
+ },
+ "t52": {
+  "verdict": "partly",
+  "answer": "The three laws set no notice period. The closest rule is AI Act Art 26(7), which requires an employer deploying a high-risk system to inform workers and their representatives before use. Notice periods come from national labour law and collective agreements.",
+  "points": [
+   {
+    "text": "Inform workers before using a high-risk system at work",
+    "source": "aiact:26(7)",
+    "quote": ""
+   }
+  ],
+  "missing": "Notice and consultation periods are national labour law, not in these texts."
+ }
+}

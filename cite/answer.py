@@ -17,6 +17,7 @@ from .search import search
 
 MODEL = os.environ.get("CITE_MODEL", "claude-opus-5-6")
 PASSAGES = 14
+CALENDAR = ("aiact:113", "aiact:111")
 
 REWRITE = """You prepare searches over three EU laws: the AI Act, the GDPR and the ePrivacy Directive.
 Give 3 short searches that would find the provisions answering the question. Write them in the vocabulary of the
@@ -72,8 +73,16 @@ def show(passage: dict) -> dict:
     return shown
 
 
-def find(question: str, searches: list[str]) -> list[dict]:
-    return search([question, *searches], PASSAGES)
+def find(question: str, searches: list[str], k: int = PASSAGES) -> list[dict]:
+    """The best passages, plus the AI Act's own calendar whenever that law comes up.
+
+    Its rules start on six different dates, set in two articles far from the rules themselves, so an
+    answer without them can be right about the rule and wrong about whether it applies yet.
+    """
+    best = search([question, *searches], k)
+    if any(p["article"].startswith("aiact:") for p in best):
+        best += [p for p in load()["passages"] if p["article"] in CALENDAR and p not in best]
+    return best
 
 
 def prompt(question: str, passages: list[dict], today: date) -> str:

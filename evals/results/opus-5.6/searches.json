@@ -1,0 +1,342 @@
+{
+ "d01": [
+  "notification of a personal data breach to the supervisory authority",
+  "personal data breach without undue delay not later than 72 hours after having become aware",
+  "processor shall notify the controller of a personal data breach"
+ ],
+ "d02": [
+  "prohibited AI practices infer emotions of a natural person in the areas of workplace and education institutions",
+  "emotion recognition system medical or safety reasons exception",
+  "emotion recognition systems transparency obligation of deployers to inform natural persons exposed"
+ ],
+ "d03": [
+  "date of application of requirements for high-risk AI systems listed in Annex III",
+  "entry into force and application of Chapter III high-risk AI systems",
+  "employment, workers' management and access to self-employment high-risk AI systems"
+ ],
+ "d04": [
+  "storing of information or gaining access to information stored in terminal equipment consent of subscriber or user",
+  "confidentiality of communications clear and comprehensive information right to refuse strictly necessary service",
+  "definition of consent freely given, specific, informed and unambiguous"
+ ],
+ "d05": [
+  "non-compliance with the prohibition of AI practices administrative fines",
+  "fines up to 35 000 000 EUR or 7 % of total worldwide annual turnover",
+  "penalties applicable to infringements by operators"
+ ],
+ "d06": [
+  "right of access by the data subject",
+  "controller shall provide a copy of the personal data undergoing processing",
+  "right to obtain a copy shall not adversely affect the rights and freedoms of others"
+ ],
+ "d07": [
+  "AI systems intended to interact directly with natural persons informed that they are interacting with an AI system",
+  "transparency obligations for providers and deployers of certain AI systems",
+  "obvious from the point of view of a reasonably well-informed natural person interaction with AI system"
+ ],
+ "d08": [
+  "high-risk AI systems Annex III employment recruitment or selection, analyse and filter job applications",
+  "AI systems to evaluate candidates and place targeted job advertisements",
+  "classification rules for high-risk AI systems profiling of natural persons"
+ ],
+ "d09": [
+  "data subject right to withdraw consent at any time",
+  "conditions for consent as easy to withdraw as to give",
+  "right to erasure where data subject withdraws consent"
+ ],
+ "d10": [
+  "records of processing activities",
+  "obligation not applicable to enterprise employing fewer than 250 persons unless processing likely to result in a risk",
+  "controller maintain record of processing activities made available to the supervisory authority"
+ ],
+ "d11": [
+  "AI literacy of staff and other persons dealing with the operation of AI systems",
+  "providers and deployers shall take measures to ensure a sufficient level of AI literacy",
+  "training of persons assigned human oversight, necessary competence, training and authority"
+ ],
+ "d12": [
+  "unsolicited communications electronic mail for direct marketing existing customers similar products or services",
+  "electronic contact details obtained in the context of a sale opportunity to object",
+  "right to object to processing for direct marketing purposes"
+ ],
+ "d13": [
+  "penalties applicable to infringements laid down by Member States",
+  "general conditions for imposing administrative fines by courts",
+  "processing of personal data relating to criminal convictions and offences"
+ ],
+ "d14": [
+  "obligations for providers of general-purpose AI models",
+  "obligations of providers of general-purpose AI models with systemic risk model evaluation",
+  "AI literacy of staff dealing with the operation of AI systems"
+ ],
+ "d15": [
+  "providers of very large online platforms systemic risks Regulation (EU) 2022/2065",
+  "human oversight measures by natural persons",
+  "liability of providers of intermediary services unaffected by this Regulation"
+ ],
+ "d16": [
+  "penalties and administrative fines laid down by Member States",
+  "administrative fines on operators total worldwide annual turnover",
+  "support measures for SMEs including start-ups established in the Union"
+ ],
+ "t01": [
+  "prohibited AI practices generating non-consensual intimate imagery of identifiable natural persons",
+  "AI system generate or manipulate realistic images depicting intimate parts or sexually explicit activities without consent",
+  "deep fake disclosure that content has been artificially generated or manipulated"
+ ],
+ "t02": [
+  "date of application of prohibited AI practices",
+  "prohibition AI system generating non-consensual intimate imagery of identifiable natural persons",
+  "entry into force and application transitional period prohibition sexually explicit content"
+ ],
+ "t03": [
+  "AI systems already placed on the market transitional period marking of synthetic content",
+  "providers of AI systems generating synthetic image content outputs marked in a machine-readable format",
+  "date of application transparency obligations artificially generated or manipulated content"
+ ],
+ "t04": [
+  "date of application high-risk AI systems covered by Union harmonisation legislation listed in Annex I",
+  "entry into force and application Article 6(1) safety component of a product",
+  "Union harmonisation legislation lifts, safety of toys third-party conformity assessment"
+ ],
+ "t05": [
+  "AI regulatory sandboxes competent authorities at least one at national level operational by",
+  "date of establishment of national AI regulatory sandbox by Member States",
+  "entry into force and application AI regulatory sandboxes deadline"
+ ],
+ "t06": [
+  "processing special categories of personal data for bias detection and correction in high-risk AI systems",
+  "data and data governance training, validation and testing data sets examination of possible biases",
+  "processing of personal data revealing racial or ethnic origin prohibition and exceptions"
+ ],
+ "t07": [
+  "AI system based on a general-purpose AI model where model and system are developed by the same provider",
+  "AI Office powers of a market surveillance authority monitor and supervise compliance",
+  "market surveillance and control of AI systems in the Union market, mutual assistance general-purpose AI systems"
+ ],
+ "t08": [
+  "AI systems already placed on the market or put into service",
+  "high-risk AI systems placed on the market before date of application significant changes in their designs",
+  "transitional rules high-risk AI systems intended to be used by public authorities"
+ ],
+ "t09": [
+  "quality management system simplified manner microenterprises",
+  "quality management system implementation proportionate to the size of the provider's organisation",
+  "derogations for specific operators SMEs small mid-cap simplified compliance"
+ ],
+ "t10": [
+  "AI literacy sufficient level technical knowledge, experience, education and training",
+  "definition of AI literacy skills, knowledge and understanding",
+  "human oversight assigned to natural persons with necessary competence and training"
+ ],
+ "t11": [
+  "prohibited AI practices social score evaluation or classification of natural persons based on social behaviour",
+  "detrimental or unfavourable treatment unjustified or disproportionate to social behaviour",
+  "social scoring unrelated social contexts personality characteristics"
+ ],
+ "t12": [
+  "create or expand facial recognition databases through untargeted scraping of facial images from the internet or CCTV footage",
+  "prohibited AI practices facial recognition",
+  "processing of biometric data for the purpose of uniquely identifying a natural person"
+ ],
+ "t13": [
+  "deployers of an AI system that generates or manipulates deep fake shall disclose content artificially generated",
+  "transparency obligations image, audio or video content constituting a deep fake",
+  "definition of deep fake"
+ ],
+ "t14": [
+  "right to explanation of individual decision-making based on high-risk AI system output",
+  "evaluate the creditworthiness of natural persons or establish their credit score high-risk",
+  "automated individual decision-making, meaningful information about the logic involved"
+ ],
+ "t15": [
+  "automatically generated logs kept by providers of high-risk AI systems",
+  "logs retention period appropriate to the intended purpose, at least six months",
+  "record-keeping automatic recording of events over the lifetime of the system"
+ ],
+ "t16": [
+  "deployers who are employers inform workers' representatives and affected workers before putting into service a high-risk AI system at the workplace",
+  "obligations of deployers of high-risk AI systems inform natural persons subject to the use",
+  "information to be provided to data subjects where personal data are collected automated decision-making"
+ ],
+ "t17": [
+  "reporting of serious incidents in the event of the death of a person not later than 10 days",
+  "providers of high-risk AI systems report serious incident to market surveillance authorities",
+  "definition of serious incident"
+ ],
+ "t18": [
+  "general-purpose AI models released under a free and open-source licence exception from obligations",
+  "providers of general-purpose AI models draw up technical documentation of the model",
+  "free and open-source licence parameters, weights, model architecture publicly available systemic risk"
+ ],
+ "t19": [
+  "providers of general-purpose AI models publicly available sufficiently detailed summary of the content used for training",
+  "technical documentation general-purpose AI model information on data used for training, testing and validation",
+  "template for summary of training content provided by the AI Office"
+ ],
+ "t20": [
+  "penalties for SMEs including start-ups lower of the percentages or amount",
+  "administrative fines interests of SMEs and start-ups economic viability",
+  "measures for providers and deployers, in particular SMEs including start-ups"
+ ],
+ "t21": [
+  "high-risk AI systems Annex III education and vocational training evaluate learning outcomes",
+  "AI systems monitoring and detecting prohibited behaviour of students during tests",
+  "classification rules for high-risk AI systems referred to in Annex III"
+ ],
+ "t22": [
+  "AI system referred to in Annex III not considered high-risk narrow procedural task",
+  "derogation no significant risk of harm, not materially influencing the outcome of decision-making",
+  "provider who considers Annex III system not high-risk shall document its assessment and register"
+ ],
+ "t23": [
+  "general-purpose AI model with systemic risk cumulative amount of computation floating point operations 10^25",
+  "classification of general-purpose AI models with systemic risk high-impact capabilities",
+  "criteria for the designation of general-purpose AI models with systemic risk"
+ ],
+ "t24": [
+  "regulation does not apply to deployers who are natural persons using AI systems in a purely personal non-professional activity",
+  "scope of the regulation AI systems exclusions",
+  "definition of deployer personal non-professional activity"
+ ],
+ "t25": [
+  "conditions applicable to child's consent in relation to information society services",
+  "child at least 16 years old, Member States lower age not below 13 years",
+  "consent given or authorised by the holder of parental responsibility over the child"
+ ],
+ "t26": [
+  "information on action taken on a request without undue delay within one month of receipt",
+  "right to erasure without undue delay",
+  "extension by two further months complexity and number of the requests"
+ ],
+ "t27": [
+  "information and actions taken on data subject requests provided free of charge",
+  "manifestly unfounded or excessive requests reasonable fee",
+  "right of access copy of personal data further copies administrative costs"
+ ],
+ "t28": [
+  "designation of the data protection officer by controller and processor",
+  "core activities regular and systematic monitoring of data subjects on a large scale",
+  "core activities large scale processing of special categories of data data protection officer"
+ ],
+ "t29": [
+  "administrative fines infringement of the data subjects' rights",
+  "fines up to 20 000 000 EUR or 4 % of total worldwide annual turnover of the preceding financial year",
+  "general conditions for imposing administrative fines"
+ ],
+ "t30": [
+  "decision based solely on automated processing including profiling producing legal effects",
+  "right to obtain human intervention, express point of view and contest the decision",
+  "AI systems for recruitment or selection of natural persons evaluate candidates human oversight"
+ ],
+ "t31": [
+  "lawfulness of processing legal bases",
+  "processing necessary for the performance of a contract, legal obligation or legitimate interests",
+  "conditions for consent"
+ ],
+ "t32": [
+  "storage limitation personal data kept no longer than necessary for the purposes",
+  "principles relating to processing of personal data",
+  "right to erasure personal data no longer necessary; period for which personal data will be stored"
+ ],
+ "t33": [
+  "processing by a processor governed by a contract",
+  "contract stipulates processor processes personal data only on documented instructions from the controller",
+  "processor sufficient guarantees, engaging another processor, delete or return personal data"
+ ],
+ "t34": [
+  "right to data portability",
+  "receive personal data in a structured, commonly used and machine-readable format",
+  "transmit those data to another controller without hindrance, directly where technically feasible"
+ ],
+ "t35": [
+  "communication of a personal data breach to the data subject",
+  "personal data breach likely to result in a high risk to the rights and freedoms of natural persons",
+  "personal data breach provider of publicly available electronic communications service notify subscriber or individual"
+ ],
+ "t36": [
+  "territorial scope controller or processor not established in the Union",
+  "offering of goods or services to data subjects in the Union or monitoring of their behaviour",
+  "representatives of controllers or processors not established in the Union"
+ ],
+ "t37": [
+  "processing of special categories of personal data explicit consent",
+  "data concerning health prohibition of processing exceptions",
+  "conditions for consent demonstrate that the data subject has consented"
+ ],
+ "t38": [
+  "right to compensation and liability material or non-material damage",
+  "right to an effective judicial remedy against a controller or processor",
+  "representation of data subjects by a not-for-profit body"
+ ],
+ "t39": [
+  "traffic data relating to subscribers erased or made anonymous when no longer needed for transmission",
+  "traffic data necessary for subscriber billing until end of period bill may be lawfully challenged or payment pursued",
+  "retention of traffic data restriction of rights national security criminal offences"
+ ],
+ "t40": [
+  "presentation and restriction of calling line identification",
+  "calling user possibility of preventing the presentation of the calling line identification on a per-call basis",
+  "exceptions overriding elimination of calling line identification malicious or nuisance calls emergency services"
+ ],
+ "t41": [
+  "general conditions for imposing administrative fines maximum amount",
+  "administrative fines up to 20 000 000 EUR or 4 % of total worldwide annual turnover",
+  "supervisory authority annual report on types of infringements notified and measures taken"
+ ],
+ "t42": [
+  "storage limitation personal data kept no longer than necessary",
+  "period for which personal data will be stored or criteria used to determine that period",
+  "processing in the context of employment recruitment"
+ ],
+ "t43": [
+  "AI system deploying subliminal, purposefully manipulative or deceptive techniques materially distorting behaviour",
+  "relationship with Regulation (EU) 2022/2065 intermediary services",
+  "request for consent presented in clear and plain language, freely given"
+ ],
+ "t44": [
+  "registration of high-risk AI systems in the EU database",
+  "EU database for high-risk AI systems listed in Annex III",
+  "information to be submitted upon registration of high-risk AI systems"
+ ],
+ "t45": [
+  "policy to comply with Union law on copyright and related rights",
+  "marking of synthetic image content artificially generated",
+  "text and data mining reservation of rights general-purpose AI models"
+ ],
+ "t46": [
+  "data protection officer designated on the basis of professional qualities and expert knowledge of data protection law",
+  "tasks of the data protection officer",
+  "position of the data protection officer resources to maintain expert knowledge"
+ ],
+ "t47": [
+  "storing of information or gaining access to information stored in the terminal equipment of a subscriber or user consent",
+  "territorial scope processing of data subjects who are in the Union",
+  "transfers of personal data to a third country"
+ ],
+ "t48": [
+  "AI Office establishment and tasks",
+  "Commission shall develop Union expertise and capabilities through the AI Office",
+  "definition of AI Office"
+ ],
+ "t49": [
+  "human oversight assigned to natural persons with necessary competence, training and authority",
+  "obligations of deployers of high-risk AI systems",
+  "human oversight high-risk AI systems designed to be effectively overseen by natural persons"
+ ],
+ "t50": [
+  "prohibited AI practices list",
+  "AI-generated text published to inform the public on matters of public interest disclosure",
+  "human review or editorial control editorial responsibility for publication of generated text"
+ ],
+ "t51": [
+  "transfers of personal data to third countries on the basis of an adequacy decision",
+  "transfers subject to appropriate safeguards standard data protection clauses",
+  "adequate level of protection third country, enforceable data subject rights and effective legal remedies"
+ ],
+ "t52": [
+  "employment, workers' management AI systems decisions affecting terms of work-related relationships, termination",
+  "inform workers' representatives and affected workers use of high-risk AI system at the workplace",
+  "processing in the context of employment more specific rules"
+ ]
+}

@@ -1,0 +1,342 @@
+{
+ "d01": [
+  "notification of a personal data breach to the supervisory authority without undue delay",
+  "personal data breach notification controller obligation time limit",
+  "communication of a personal data breach to the data subject"
+ ],
+ "d02": [
+  "emotion recognition in the areas of the workplace and education institutions",
+  "prohibited AI practices emotion recognition systems",
+  "biometric data inferring emotions of natural persons deployer obligations"
+ ],
+ "d03": [
+  "date of application of the obligations for high-risk AI systems referred to in Annex III",
+  "entry into force and date of application of the Regulation",
+  "transitional provisions high-risk AI systems placed on the market before the date of application"
+ ],
+ "d04": [
+  "consent for storing information on terminal equipment of a subscriber or user",
+  "exemption from consent for strictly necessary storage of information",
+  "analytics cookies terminal equipment prior consent requirement"
+ ],
+ "d05": [
+  "infringements of the prohibition of AI practices referred to in Article 5 administrative fines",
+  "penalties for prohibited AI practices maximum fine percentage of total worldwide annual turnover",
+  "penalties Article 99 infringements of the Regulation"
+ ],
+ "d06": [
+  "right of access by the data subject confirmation of processing and copy of personal data",
+  "right of access Article 15 copy of the personal data undergoing processing",
+  "time limit for responding to data subject requests one month extension"
+ ],
+ "d07": [
+  "AI systems intended to interact directly with natural persons must inform them they are interacting with an AI system",
+  "transparency obligations for providers of AI systems interacting with natural persons",
+  "disclosure that the natural person is interacting with an AI system"
+ ],
+ "d08": [
+  "AI systems intended to be used for recruitment or selection of natural persons analysing and filtering job applications",
+  "high-risk AI systems employment workers management and access to self-employment Annex III",
+  "AI systems intended to be used to make decisions affecting terms of work-related relationships"
+ ],
+ "d09": [
+  "right to withdraw consent at any time",
+  "withdrawal of consent shall not affect the lawfulness of processing based on consent before its withdrawal",
+  "withdrawal of consent as easy as giving consent"
+ ],
+ "d10": [
+  "record of processing activities obligation exemption for enterprises employing fewer than 250 persons",
+  "records of processing activities maintained by the controller or processor",
+  "content of the record of processing activities"
+ ],
+ "d11": [
+  "AI literacy of staff and other persons dealing with the operation and use of AI systems",
+  "sufficient level of AI literacy providers and deployers take measures",
+  "training of staff AI systems knowledge and competence obligations"
+ ],
+ "d12": [
+  "soft opt-in electronic mail direct marketing similar products and services",
+  "unsolicited communications for direct marketing consent requirement",
+  "electronic contact details obtained in the context of a sale of a product or service"
+ ],
+ "d13": [
+  "administrative fines amount imposed by national authority or court",
+  "penalties Member States effective proportionate and dissuasive",
+  "fine for infringement maximum amount national law"
+ ],
+ "d14": [
+  "AI literacy obligations for providers and deployers training of staff",
+  "testing of high-risk AI systems in real-world conditions prior to placing on the market",
+  "training data governance training validation and testing data sets"
+ ],
+ "d15": [
+  "adequate human resources and expertise for content moderation",
+  "content moderation staffing of providers of online platforms",
+  "human oversight and human resources of very large online platforms risk mitigation"
+ ],
+ "d16": [
+  "corporate income tax rate applicable in Ireland",
+  "taxation of AI companies in a Member State",
+  "national tax treatment of technology companies"
+ ],
+ "t01": [
+  "prohibited AI practices manipulative techniques exploitation of vulnerabilities",
+  "deep fake definition artificially generated or manipulated image audio or video content",
+  "non-consensual intimate images generation AI system prohibition"
+ ],
+ "t02": [
+  "date of application of the prohibitions of AI practices",
+  "entry into force and application of the Regulation prohibited practices",
+  "transitional provisions prohibited AI practices apply from"
+ ],
+ "t03": [
+  "marking of AI-generated synthetic audio image video or text outputs in a machine-readable format",
+  "providers of AI systems generating synthetic content shall ensure outputs are detectable",
+  "date of application of transparency obligations for AI-generated content"
+ ],
+ "t04": [
+  "high-risk AI systems that are safety components of products covered by Union harmonisation legislation Annex I",
+  "AI systems intended to be used as safety components of machinery lifts or toys",
+  "date of application for AI systems embedded in regulated products Article 6(1)"
+ ],
+ "t05": [
+  "AI regulatory sandboxes established by national competent authorities at least one per Member State",
+  "date of application of the provisions on AI regulatory sandboxes",
+  "transitional provisions regulatory sandboxes operational by date of application"
+ ],
+ "t06": [
+  "processing of special categories of personal data for bias detection and correction in high-risk AI systems",
+  "processing special categories of personal data strictly necessary safeguards",
+  "racial or ethnic origin processing exception for bias monitoring"
+ ],
+ "t07": [
+  "general-purpose AI model integrated into an AI system by the same provider",
+  "market surveillance authority competent for AI systems enforcement",
+  "AI Office supervision and enforcement powers for general-purpose AI models"
+ ],
+ "t08": [
+  "AI systems placed on the market or put into service before the date of application transitional provisions",
+  "high-risk AI systems already placed on the market apply only in case of significant changes in design",
+  "legacy AI systems transitional provisions"
+ ],
+ "t09": [
+  "quality management system proportionate to the size of the provider's organisation",
+  "simplified quality management system for microenterprises and small enterprises",
+  "SMEs including start-ups simplified compliance obligations"
+ ],
+ "t10": [
+  "AI literacy sufficient level of knowledge taking into account technical knowledge experience education and training",
+  "Article 4 AI literacy staff and persons on whose behalf AI systems are operated",
+  "measures to ensure a sufficient level of AI literacy"
+ ],
+ "t11": [
+  "social scoring evaluation or classification of natural persons based on social behaviour",
+  "detrimental treatment in unrelated social contexts unjustified or disproportionate",
+  "prohibited AI practices social scoring by public authorities"
+ ],
+ "t12": [
+  "untargeted scraping of facial images from the internet or CCTV footage to create or expand facial recognition databases",
+  "prohibited AI practice facial recognition database creation",
+  "biometric identification and facial images collection prohibited practices"
+ ],
+ "t13": [
+  "transparency obligations for deployers of deep fakes disclose that content has been artificially generated or manipulated",
+  "artificially generated or manipulated image audio or video content disclosure",
+  "clearly and visibly disclose AI-generated content to natural persons"
+ ],
+ "t14": [
+  "right to obtain human intervention and an explanation of an individual decision based on automated processing",
+  "decision based solely on automated processing including profiling significant effects",
+  "creditworthiness evaluation credit scoring high-risk AI system explanation of decision"
+ ],
+ "t15": [
+  "automatically generated logs kept by providers of high-risk AI systems",
+  "retention period for logs appropriate to the intended purpose of the high-risk AI system",
+  "record-keeping high-risk AI systems logging capabilities"
+ ],
+ "t16": [
+  "deployers that are employers inform workers' representatives and affected workers before putting a high-risk AI system into use",
+  "information to natural persons subject to decisions taken by high-risk AI systems",
+  "obligations of deployers of high-risk AI systems in the workplace"
+ ],
+ "t17": [
+  "reporting of serious incidents by providers of high-risk AI systems",
+  "serious incident death of a person reporting deadline",
+  "post-market monitoring serious incident report to market surveillance authorities"
+ ],
+ "t18": [
+  "free and open-source licence exemption from technical documentation obligations",
+  "general-purpose AI model open-source exceptions to transparency obligations",
+  "technical documentation of general-purpose AI models Annex XI"
+ ],
+ "t19": [
+  "sufficiently detailed summary about the content used for training general-purpose AI models",
+  "public summary of training content template provided by the AI Office",
+  "technical documentation of general-purpose AI model information on training data"
+ ],
+ "t20": [
+  "administrative fines taking into account the size of the provider and of SMEs including start-ups",
+  "fines for SMEs and start-ups lower of the percentage or the amount",
+  "penalties for SMEs including start-ups proportionate"
+ ],
+ "t21": [
+  "AI systems intended to be used to determine access or admission to educational and vocational training institutions",
+  "AI systems intended to evaluate learning outcomes high-risk Annex III education",
+  "AI systems to assess the appropriate level of education of a person"
+ ],
+ "t22": [
+  "high-risk AI system not considered high-risk where it is intended to perform a narrow procedural task",
+  "preparatory task exemption from high-risk classification",
+  "derogation from classification as high-risk AI system Article 6(3)"
+ ],
+ "t23": [
+  "general-purpose AI model with systemic risk high-impact capabilities",
+  "cumulative amount of computation used for training measured in floating point operations",
+  "criteria for designation of general-purpose AI models with systemic risk Annex XIII"
+ ],
+ "t24": [
+  "scope of the Regulation does not apply to AI systems used for purely personal non-professional activity",
+  "exclusions from scope military research and personal use",
+  "AI system put into service for personal use scope exclusion"
+ ],
+ "t25": [
+  "conditions applicable to a child's consent in relation to information society services",
+  "age at which a child may give consent to processing of personal data Member States may provide a lower age",
+  "information society services offered directly to a child parental responsibility consent"
+ ],
+ "t26": [
+  "right to erasure without undue delay and in any event within one month of receipt of the request",
+  "modalities for exercising the rights of the data subject time limit extended by two further months",
+  "right to erasure Article 17 controller obligation to erase personal data"
+ ],
+ "t27": [
+  "right of access by the data subject copy of personal data free of charge",
+  "controller may charge a reasonable fee for manifestly unfounded or excessive requests",
+  "first copy of personal data provided free of charge"
+ ],
+ "t28": [
+  "designation of a data protection officer where core activities require large scale regular and systematic monitoring",
+  "data protection officer designation public authority or body",
+  "data protection officer designated on the basis of professional qualities"
+ ],
+ "t29": [
+  "infringements of the data subjects' rights pursuant to Articles 12 to 22 administrative fines",
+  "higher maximum amount of administrative fines for infringements of data subject rights",
+  "maximum amount of administrative fine for infringement of rights of the data subject"
+ ],
+ "t30": [
+  "right not to be subject to a decision based solely on automated processing including profiling",
+  "right to obtain human intervention to express his or her point of view and to contest the decision",
+  "automated individual decision-making safeguards significant effects"
+ ],
+ "t31": [
+  "conditions for consent freely given specific informed and unambiguous indication",
+  "lawfulness of processing consent or legitimate interests of the controller",
+  "processing based on consent necessary for the performance of a contract"
+ ],
+ "t32": [
+  "storage limitation personal data kept no longer than is necessary for the purposes",
+  "period for which the personal data will be stored criteria used to determine that period",
+  "right to erasure when personal data are no longer necessary"
+ ],
+ "t33": [
+  "processing by a processor governed by a contract or other legal act binding the processor",
+  "processor shall process personal data only on documented instructions from the controller",
+  "contract content processor subject-matter duration nature and purpose of the processing"
+ ],
+ "t34": [
+  "right to data portability structured commonly used and machine-readable format",
+  "transmit personal data to another controller without hindrance",
+  "data subject right to receive personal data provided to a controller"
+ ],
+ "t35": [
+  "communication of a personal data breach to the data subject without undue delay where likely to result in a high risk",
+  "notification of personal data breach to data subject conditions for not communicating",
+  "personal data breach likely to result in a high risk to the rights and freedoms of natural persons"
+ ],
+ "t36": [
+  "territorial scope controller not established in the Union offering goods or services to data subjects",
+  "monitoring of the behaviour of data subjects as far as their behaviour takes place within the Union",
+  "representative of controllers or processors not established in the Union"
+ ],
+ "t37": [
+  "processing of data concerning health is prohibited unless explicit consent of the data subject",
+  "explicit consent to processing of special categories of personal data",
+  "exceptions to the prohibition on processing special categories of personal data"
+ ],
+ "t38": [
+  "right to compensation and liability for material or non-material damage as a result of an infringement",
+  "any person who has suffered damage shall have the right to receive compensation from the controller or processor",
+  "joint and several liability of controllers and processors for damage"
+ ],
+ "t39": [
+  "traffic data erased or made anonymous when no longer needed for the transmission of a communication",
+  "traffic data processed for the purpose of subscriber billing and interconnection payments",
+  "retention of traffic data for billing purposes until the end of the period during which the bill may be challenged"
+ ],
+ "t40": [
+  "calling line identification presentation suppress the presentation of the calling line",
+  "anonymous calls and option to reject incoming calls with suppressed calling line",
+  "calling line identification restriction per call and per line"
+ ],
+ "t41": [
+  "maximum amount of administrative fines per infringement percentage of total worldwide annual turnover",
+  "administrative fines shall be effective proportionate and dissuasive general conditions",
+  "infringements of the basic principles for processing administrative fines higher maximum"
+ ],
+ "t42": [
+  "storage limitation personal data kept for no longer than necessary Article 5",
+  "period for which personal data are stored retention of application documents",
+  "data minimisation and storage limitation of personal data in recruitment"
+ ],
+ "t43": [
+  "dark patterns online interface design that deceives or manipulates recipients of the service",
+  "online platforms shall not design interfaces that deceive or manipulate users",
+  "deceptive design practices prohibited for providers of online platforms"
+ ],
+ "t44": [
+  "registration of high-risk AI systems in the EU database",
+  "fees charged for registration in the Union database",
+  "EU database for high-risk AI systems entries Article 71"
+ ],
+ "t45": [
+  "copyright and related rights policy of general-purpose AI model providers text and data mining opt-out",
+  "copyright protection term of works generated by AI",
+  "computer-generated works copyright ownership and duration"
+ ],
+ "t46": [
+  "professional qualities and expert knowledge of data protection law and practices for the data protection officer",
+  "data protection officer tasks and position",
+  "certification of data protection officers qualifications"
+ ],
+ "t47": [
+  "storing of information or gaining of access to information already stored in the terminal equipment of a subscriber or user consent",
+  "cookies consent prior to storing information on terminal equipment",
+  "strictly necessary exemption for information society service explicitly requested by the user"
+ ],
+ "t48": [
+  "AI Office establishment within the Commission staffing and resources",
+  "AI Office tasks and organisation of the Office",
+  "staff of the AI Office expert personnel"
+ ],
+ "t49": [
+  "human oversight of high-risk AI systems natural persons with the necessary competence training and authority",
+  "persons assigned to human oversight Article 14",
+  "competence and authority of natural persons overseeing high-risk AI systems"
+ ],
+ "t50": [
+  "list of prohibited artificial intelligence practices",
+  "AI system generating text published with the purpose of informing the public on matters of public interest",
+  "disclosure of AI-generated text published to inform the public"
+ ],
+ "t51": [
+  "Court of Justice judgment transfers of personal data to third countries appropriate safeguards",
+  "invalidity of adequacy decision Privacy Shield standard contractual clauses",
+  "transfer of personal data to a third country adequacy decision Court of Justice"
+ ],
+ "t52": [
+  "information and consultation of workers before introducing AI systems in the workplace",
+  "deployers that are employers inform workers' representatives before putting high-risk AI system into service",
+  "notice period for dismissal or redundancy due to automation"
+ ]
+}
