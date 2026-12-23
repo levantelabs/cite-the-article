@@ -1,0 +1,4 @@
+-r requirements.txt
+beautifulsoup4>=4.12,<5  # only to rebuild data/law.json
+httpx                    # the web tests
+pytest>=8

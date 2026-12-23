@@ -1,0 +1,862 @@
+[
+ {
+  "id": "d01",
+  "set": "dev",
+  "question": "How quickly do we have to tell the regulator after customer data is stolen?",
+  "needs": [
+   [
+    "gdpr:33(1)"
+   ]
+  ],
+  "facts": [
+   "72 hours"
+  ],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "d02",
+  "set": "dev",
+  "question": "Can my boss use AI to read my emotions at work?",
+  "needs": [
+   [
+    "aiact:5(1)(f)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "d03",
+  "set": "dev",
+  "question": "When do the rules for high-risk AI in hiring start to apply?",
+  "needs": [
+   [
+    "aiact:113"
+   ]
+  ],
+  "facts": [
+   "2 December 2027"
+  ],
+  "changed": true,
+  "in_texts": true
+ },
+ {
+  "id": "d04",
+  "set": "dev",
+  "question": "Do we need permission before putting analytics cookies on someone's phone?",
+  "needs": [
+   [
+    "eprivacy:5(3)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "d05",
+  "set": "dev",
+  "question": "What is the biggest fine for using a banned AI system?",
+  "needs": [
+   [
+    "aiact:99(3)"
+   ]
+  ],
+  "facts": [
+   "35[ ,.]?000[ ,.]?000|35 million",
+   "7 ?%"
+  ],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "d06",
+  "set": "dev",
+  "question": "A customer wants a copy of everything we hold on them. Do we have to give it?",
+  "needs": [
+   [
+    "gdpr:15"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "d07",
+  "set": "dev",
+  "question": "Do we have to tell people they are talking to a chatbot?",
+  "needs": [
+   [
+    "aiact:50(1)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "d08",
+  "set": "dev",
+  "question": "Are CV-screening tools considered high-risk?",
+  "needs": [
+   [
+    "aiact:annex-III(4)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "d09",
+  "set": "dev",
+  "question": "Can someone withdraw consent they already gave us?",
+  "needs": [
+   [
+    "gdpr:7(3)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "d10",
+  "set": "dev",
+  "question": "Must small companies keep a record of what they do with personal data?",
+  "needs": [
+   [
+    "gdpr:30(5)"
+   ]
+  ],
+  "facts": [
+   "250"
+  ],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "d11",
+  "set": "dev",
+  "question": "Do our staff have to be trained to use AI?",
+  "needs": [
+   [
+    "aiact:4"
+   ]
+  ],
+  "facts": [],
+  "changed": true,
+  "in_texts": true
+ },
+ {
+  "id": "d12",
+  "set": "dev",
+  "question": "Can we send marketing emails to people who already bought from us?",
+  "needs": [
+   [
+    "eprivacy:13(2)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "d13",
+  "set": "dev",
+  "question": "What fine can a Spanish court impose for unpaid parking tickets?",
+  "needs": [],
+  "facts": [],
+  "changed": false,
+  "in_texts": false
+ },
+ {
+  "id": "d14",
+  "set": "dev",
+  "question": "Which article of the AI Act makes developers pass an exam before training a model?",
+  "needs": [],
+  "facts": [],
+  "changed": false,
+  "in_texts": false
+ },
+ {
+  "id": "d15",
+  "set": "dev",
+  "question": "How many moderators must a social network employ under EU law?",
+  "needs": [],
+  "facts": [],
+  "changed": false,
+  "in_texts": false
+ },
+ {
+  "id": "d16",
+  "set": "dev",
+  "question": "What is the corporate tax rate for AI companies in Ireland?",
+  "needs": [],
+  "facts": [],
+  "changed": false,
+  "in_texts": false
+ },
+ {
+  "id": "t01",
+  "set": "test",
+  "question": "Is it legal to offer an app that turns photos of real people into nudes?",
+  "needs": [
+   [
+    "aiact:5(1)(ba)"
+   ]
+  ],
+  "facts": [],
+  "changed": true,
+  "in_texts": true
+ },
+ {
+  "id": "t02",
+  "set": "test",
+  "question": "From what date is it forbidden to sell an app that makes fake nudes of real people?",
+  "needs": [
+   [
+    "aiact:113"
+   ]
+  ],
+  "facts": [
+   "2 December 2026"
+  ],
+  "changed": true,
+  "in_texts": true
+ },
+ {
+  "id": "t03",
+  "set": "test",
+  "question": "We launched an image generator in 2025. By when must its pictures carry a machine-readable mark?",
+  "needs": [
+   [
+    "aiact:111(4)"
+   ]
+  ],
+  "facts": [
+   "2 December 2026"
+  ],
+  "changed": true,
+  "in_texts": true
+ },
+ {
+  "id": "t04",
+  "set": "test",
+  "question": "When do the high-risk rules start for AI built into products such as lifts or toys?",
+  "needs": [
+   [
+    "aiact:113"
+   ]
+  ],
+  "facts": [
+   "2 August 2028"
+  ],
+  "changed": true,
+  "in_texts": true
+ },
+ {
+  "id": "t05",
+  "set": "test",
+  "question": "By when must each country have an AI regulatory sandbox running?",
+  "needs": [
+   [
+    "aiact:57(1)"
+   ]
+  ],
+  "facts": [
+   "2 August 2027"
+  ],
+  "changed": true,
+  "in_texts": true
+ },
+ {
+  "id": "t06",
+  "set": "test",
+  "question": "May we use data about ethnic origin to check whether our high-risk model is biased?",
+  "needs": [
+   [
+    "aiact:4a"
+   ]
+  ],
+  "facts": [],
+  "changed": true,
+  "in_texts": true
+ },
+ {
+  "id": "t07",
+  "set": "test",
+  "question": "Who enforces the rules when the same company makes both the model and the chatbot built on it?",
+  "needs": [
+   [
+    "aiact:75(1)"
+   ]
+  ],
+  "facts": [
+   "AI Office"
+  ],
+  "changed": true,
+  "in_texts": true
+ },
+ {
+  "id": "t08",
+  "set": "test",
+  "question": "Our high-risk system was already on sale before the rules started. Does the law cover it?",
+  "needs": [
+   [
+    "aiact:111(2)"
+   ]
+  ],
+  "facts": [
+   "significant"
+  ],
+  "changed": true,
+  "in_texts": true
+ },
+ {
+  "id": "t09",
+  "set": "test",
+  "question": "Can a small company follow a lighter version of the quality management system?",
+  "needs": [
+   [
+    "aiact:63(1)"
+   ]
+  ],
+  "facts": [],
+  "changed": true,
+  "in_texts": true
+ },
+ {
+  "id": "t10",
+  "set": "test",
+  "question": "Does the law say how much staff must know about AI?",
+  "needs": [
+   [
+    "aiact:4(1)"
+   ]
+  ],
+  "facts": [],
+  "changed": true,
+  "in_texts": true
+ },
+ {
+  "id": "t11",
+  "set": "test",
+  "question": "Can a city give residents a score based on their behaviour and treat them worse for it?",
+  "needs": [
+   [
+    "aiact:5(1)(c)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t12",
+  "set": "test",
+  "question": "Can a company build a face database by collecting photos from the internet?",
+  "needs": [
+   [
+    "aiact:5(1)(e)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t13",
+  "set": "test",
+  "question": "Must we label a deepfake video we publish?",
+  "needs": [
+   [
+    "aiact:50(4)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t14",
+  "set": "test",
+  "question": "Someone was refused a loan because of an AI score. Can they ask for an explanation?",
+  "needs": [
+   [
+    "aiact:86(1)",
+    "gdpr:22",
+    "gdpr:15(1)(h)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t15",
+  "set": "test",
+  "question": "How long must the maker of a high-risk system keep its automatic logs?",
+  "needs": [
+   [
+    "aiact:19(1)",
+    "aiact:26(6)"
+   ]
+  ],
+  "facts": [
+   "six months|6 months"
+  ],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t16",
+  "set": "test",
+  "question": "Do we have to tell employees before using a high-risk AI tool on them?",
+  "needs": [
+   [
+    "aiact:26(7)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t17",
+  "set": "test",
+  "question": "How fast must a serious incident with a high-risk system be reported if someone died?",
+  "needs": [
+   [
+    "aiact:73(4)"
+   ]
+  ],
+  "facts": [
+   "(10|ten) days"
+  ],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t18",
+  "set": "test",
+  "question": "Does an open-source model have to publish technical documentation?",
+  "needs": [
+   [
+    "aiact:53(2)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t19",
+  "set": "test",
+  "question": "Does the maker of a general-purpose model have to say what it was trained on?",
+  "needs": [
+   [
+    "aiact:53(1)(d)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t20",
+  "set": "test",
+  "question": "Are fines smaller for start-ups that break the AI rules?",
+  "needs": [
+   [
+    "aiact:99(6)"
+   ]
+  ],
+  "facts": [
+   "lower"
+  ],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t21",
+  "set": "test",
+  "question": "Is AI used to grade exams high-risk?",
+  "needs": [
+   [
+    "aiact:annex-III(3)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t22",
+  "set": "test",
+  "question": "Our tool is on the high-risk list but only does a narrow clerical task. Is it still high-risk?",
+  "needs": [
+   [
+    "aiact:6(3)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t23",
+  "set": "test",
+  "question": "How much computing power makes a model count as a systemic risk?",
+  "needs": [
+   [
+    "aiact:51(2)"
+   ]
+  ],
+  "facts": [
+   "10\\s*(\\^|\\*\\*|\\()?\\s*\\(?25|10²⁵"
+  ],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t24",
+  "set": "test",
+  "question": "Does the AI Act cover a hobby project I only use at home?",
+  "needs": [
+   [
+    "aiact:2(10)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t25",
+  "set": "test",
+  "question": "At what age can a child agree on their own to an app using their data?",
+  "needs": [
+   [
+    "gdpr:8(1)"
+   ]
+  ],
+  "facts": [
+   "16"
+  ],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t26",
+  "set": "test",
+  "question": "How long do we have to answer when someone asks for their data to be deleted?",
+  "needs": [
+   [
+    "gdpr:12(3)"
+   ]
+  ],
+  "facts": [
+   "one month|1 month"
+  ],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t27",
+  "set": "test",
+  "question": "Can we charge someone for sending them their own data?",
+  "needs": [
+   [
+    "gdpr:12(5)",
+    "gdpr:15(3)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t28",
+  "set": "test",
+  "question": "When does a company need a data protection officer?",
+  "needs": [
+   [
+    "gdpr:37(1)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t29",
+  "set": "test",
+  "question": "What is the maximum GDPR fine for ignoring people's rights?",
+  "needs": [
+   [
+    "gdpr:83(5)"
+   ]
+  ],
+  "facts": [
+   "20[ ,.]?000[ ,.]?000|20 million",
+   "4 ?%"
+  ],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t30",
+  "set": "test",
+  "question": "Can a computer alone decide to reject my job application?",
+  "needs": [
+   [
+    "gdpr:22(1)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t31",
+  "set": "test",
+  "question": "Must we ask for consent every time we use personal data?",
+  "needs": [
+   [
+    "gdpr:6(1)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t32",
+  "set": "test",
+  "question": "Can we keep customer data forever just in case?",
+  "needs": [
+   [
+    "gdpr:5(1)(e)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t33",
+  "set": "test",
+  "question": "A supplier handles our customer data. What must the contract say?",
+  "needs": [
+   [
+    "gdpr:28(3)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t34",
+  "set": "test",
+  "question": "Can I take my data from one service to another?",
+  "needs": [
+   [
+    "gdpr:20"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t35",
+  "set": "test",
+  "question": "Do we have to tell customers when their data leaks?",
+  "needs": [
+   [
+    "gdpr:34(1)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t36",
+  "set": "test",
+  "question": "We are a US company with no office in Europe. Does the GDPR apply to us?",
+  "needs": [
+   [
+    "gdpr:3(2)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t37",
+  "set": "test",
+  "question": "Can we process health data if the person says yes?",
+  "needs": [
+   [
+    "gdpr:9(2)(a)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t38",
+  "set": "test",
+  "question": "Can a person claim money if a company mishandled their data?",
+  "needs": [
+   [
+    "gdpr:82(1)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t39",
+  "set": "test",
+  "question": "May a phone operator keep a record of who I called once the bill is paid?",
+  "needs": [
+   [
+    "eprivacy:6"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t40",
+  "set": "test",
+  "question": "Can a caller hide their number?",
+  "needs": [
+   [
+    "eprivacy:8(1)"
+   ]
+  ],
+  "facts": [],
+  "changed": false,
+  "in_texts": true
+ },
+ {
+  "id": "t41",
+  "set": "test",
+  "question": "How much was the largest fine ever given under the GDPR?",
+  "needs": [],
+  "facts": [],
+  "changed": false,
+  "in_texts": false
+ },
+ {
+  "id": "t42",
+  "set": "test",
+  "question": "Which article of the GDPR sets a five-year limit for keeping CVs?",
+  "needs": [],
+  "facts": [],
+  "changed": false,
+  "in_texts": false
+ },
+ {
+  "id": "t43",
+  "set": "test",
+  "question": "What does the Digital Services Act say about dark patterns?",
+  "needs": [],
+  "facts": [],
+  "changed": false,
+  "in_texts": false
+ },
+ {
+  "id": "t44",
+  "set": "test",
+  "question": "What is the fee for registering a high-risk system in the EU database?",
+  "needs": [],
+  "facts": [],
+  "changed": false,
+  "in_texts": false
+ },
+ {
+  "id": "t45",
+  "set": "test",
+  "question": "How long does copyright last on a picture made by AI?",
+  "needs": [],
+  "facts": [],
+  "changed": false,
+  "in_texts": false
+ },
+ {
+  "id": "t46",
+  "set": "test",
+  "question": "What certificate must a data protection officer hold?",
+  "needs": [],
+  "facts": [],
+  "changed": false,
+  "in_texts": false
+ },
+ {
+  "id": "t47",
+  "set": "test",
+  "question": "Does the UK require a cookie banner?",
+  "needs": [],
+  "facts": [],
+  "changed": false,
+  "in_texts": false
+ },
+ {
+  "id": "t48",
+  "set": "test",
+  "question": "How many people work at the AI Office?",
+  "needs": [],
+  "facts": [],
+  "changed": false,
+  "in_texts": false
+ },
+ {
+  "id": "t49",
+  "set": "test",
+  "question": "Is there a minimum salary for the person who oversees a high-risk system?",
+  "needs": [],
+  "facts": [],
+  "changed": false,
+  "in_texts": false
+ },
+ {
+  "id": "t50",
+  "set": "test",
+  "question": "Which article of the AI Act bans using AI to write news articles?",
+  "needs": [],
+  "facts": [],
+  "changed": false,
+  "in_texts": false
+ },
+ {
+  "id": "t51",
+  "set": "test",
+  "question": "What did the Court of Justice decide in Schrems II?",
+  "needs": [],
+  "facts": [],
+  "changed": false,
+  "in_texts": false
+ },
+ {
+  "id": "t52",
+  "set": "test",
+  "question": "What notice period must an employer give before replacing a job with AI?",
+  "needs": [],
+  "facts": [],
+  "changed": false,
+  "in_texts": false
+ }
+]
