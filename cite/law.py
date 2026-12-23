@@ -47,7 +47,7 @@ def normal(text: str) -> str:
 class Check:
     status: str          # "exact", "elsewhere" or "missing"
     source: str          # where the words really are; the given source if they are nowhere
-    lines: list[int]     # which lines of the article hold them
+    spans: list[tuple[int, int, int]]  # where: line of the article, first and last character
     amended: bool = False
 
 
@@ -72,10 +72,11 @@ def check_quote(source: str, quote: str) -> Check:
         hit = [i for i, s in enumerate(starts)
                if s < at + len(wanted) and s + len(normal_keep(lines[i]["text"])) > at]
         inside = all(l["ref"].startswith(ref) or ref.startswith(l["ref"]) for l in (lines[i] for i in hit))
+        spans = [(i, max(0, at - starts[i]), min(len(lines[i]["text"]), at + len(wanted) - starts[i])) for i in hit]
         amended = any(lines[i]["amended"] for i in hit)
         if inside:
-            return Check("exact", f"{article_id}{ref}", hit, amended)
-        best = best or Check("elsewhere", f"{article_id}{lines[hit[0]]['ref']}", hit, amended)
+            return Check("exact", f"{article_id}{ref}", spans, amended)
+        best = best or Check("elsewhere", f"{article_id}{lines[hit[0]]['ref']}", spans, amended)
         at = joined.find(wanted, at + 1)
     return best or Check("missing", source, [])
 

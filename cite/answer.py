@@ -3,7 +3,7 @@
 1. Claude rewrites the question in the words a law would use ("cookies" appears in no article).
 2. Code finds the passages for the question and its rewrites.
 3. Claude answers from those passages only, copying a quote for every point.
-4. Code looks each quote up in the law. A point whose quote is not there is not shown as law.
+4. Code looks each quote up in the law. A point whose quote is not there is marked as not in the law.
 """
 import json
 import os
@@ -98,7 +98,7 @@ def check(answer: Answer) -> dict:
         found = check_quote(point.source, point.quote)
         points.append({
             "text": point.text, "quote": point.quote, "status": found.status, "source": found.source,
-            "label": label(found.source), "amended": found.amended, "lines": found.lines,
+            "label": label(found.source), "amended": found.amended, "spans": found.spans,
             "article": parse_source(found.source)[0] if found.status != "missing" else None,
         })
     backed = [p for p in points if p["status"] != "missing"]
@@ -106,6 +106,16 @@ def check(answer: Answer) -> dict:
     if verdict != "not_in_texts" and not backed:
         verdict = "unproven"  # an answer with no quote that holds is not shown as an answer
     return {"verdict": verdict, "answer": answer.answer, "points": points, "missing": answer.missing}
+
+
+def law_text(source: str) -> dict:
+    """A whole article, ready to show or to hand to a model."""
+    data = load()
+    article = data["by_article"][parse_source(source)[0]]
+    law = data["laws"][article["law"]]
+    return {"id": article["id"], "law": law["short"], "law_name": law["name"], "ref": article["ref"],
+            "title": article["title"], "url": law["url"], "as_of": law["as_of"],
+            "amended_by": law["amended_by"], "lines": article["lines"]}
 
 
 def _call(client, system: str, content: str, shape, effort: str):

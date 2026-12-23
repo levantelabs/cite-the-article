@@ -12,7 +12,7 @@ from datetime import date
 from pathlib import Path
 
 from cite.answer import ANSWER, PASSAGES, Answer, ask, check, find, prompt
-from cite.law import parse_source
+from cite.law import MIN_QUOTE, check_quote, parse_source
 from cite.search import search
 
 HERE = Path(__file__).resolve().parent
@@ -70,9 +70,15 @@ def export(name: str):
     (folder / "prompts.txt").write_text("\n".join(lines), encoding="utf-8")
 
 
+def real(source: str, quote: str) -> bool:
+    """Are the words in the law? A quote shortened with "..." is fair if every part is there."""
+    parts = [p for p in re.split(r"\.\.\.|…|\[[^\]]*\]", quote) if len(p.strip()) >= MIN_QUOTE] or [quote]
+    return all(check_quote(source, p).status != "missing" for p in parts)
+
+
 def grade(name: str, which="test") -> dict:
     answers = json.loads((RESULTS / name / "answers.json").read_text(encoding="utf-8"))
-    tally = {k: [0, 0] for k in ("answered", "cited", "fact", "changed", "refused", "quotes", "place")}
+    tally = {k: [0, 0] for k in ("answered", "cited", "fact", "changed", "refused", "false", "place")}
     misses = []
 
     def mark(key, good, question, why):
@@ -100,15 +106,19 @@ def grade(name: str, which="test") -> dict:
         if q["changed"]:
             mark("changed", cited and fact, q, f"{claimed} {raw['answer']}")
         for p in result["points"]:
-            mark("quotes", p["status"] != "missing", q, p["quote"])
-            mark("place", p["status"] == "exact", q, p["source"])
+            if p["quote"].strip():  # from memory, a model may say it cannot quote; that is not a false quote
+                tally["false"][1] += 1
+                if not real(p["source"], p["quote"]):
+                    tally["false"][0] += 1
+                    misses.append(f"{q['id']} false quote: {p['quote']}")
+                mark("place", p["status"] == "exact", q, p["source"])
     return {"score": tally, "misses": misses}
 
 
 NAMES = {"answered": "gives an answer when there is one", "cited": "cites the right provision",
          "fact": "states the checkable fact", "changed": "right on what changed in 2026",
-         "refused": "says it is not in the texts", "quotes": "quotes found word for word",
-         "place": "quotes found where they were cited"}
+         "refused": "says it is not in the texts", "false": "quotes with words not in the law",
+         "place": "quotes unbroken and at the cited place"}
 
 
 def main(argv: list[str]):
