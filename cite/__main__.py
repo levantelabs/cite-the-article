@@ -1,24 +1,31 @@
-"""python -m cite [serve | ask "question" | search "words" | mcp | build]"""
+"""cite [serve [--port N] [--no-open] | ask "question" | search "words" | mcp | build]"""
 import sys
 
 
-def main(argv: list[str]):
+def main(argv: list[str] | None = None):
+    argv = sys.argv[1:] if argv is None else argv
     command, rest = (argv or ["serve"])[0], argv[1:]
     if command == "serve":
+        import socket
         import threading
         import webbrowser
 
         import uvicorn
+        port = int(rest[rest.index("--port") + 1]) if "--port" in rest[:-1] else 8650
+        with socket.socket() as probe:
+            if probe.connect_ex(("127.0.0.1", port)) == 0:
+                sys.exit(f"Port {port} is in use. Try: cite serve --port {port + 1}")
+        print(f"Cite the Article: http://127.0.0.1:{port} (Ctrl+C to stop)")
         if "--no-open" not in rest:
-            threading.Timer(1.5, webbrowser.open, ["http://127.0.0.1:8650"]).start()
-        uvicorn.run("cite.web:app", host="127.0.0.1", port=8650, log_level="warning")
+            threading.Timer(1.5, webbrowser.open, [f"http://127.0.0.1:{port}"]).start()
+        uvicorn.run("cite.web:app", host="127.0.0.1", port=port, log_level="warning")
     elif command == "ask" and rest:
-        from .answer import ask
+        from .answer import FOUND, ask
         result = ask(" ".join(rest))
         print(f"\n{result['answer']}\n" if result["verdict"] != "unproven" else "\nNo quote held up, so there is no answer.\n")
         for p in result["points"]:
-            print(f"- {p['text']}\n  {p['label']}: “{p['quote']}”" if p["status"] != "missing"
-                  else f"- NOT IN THE LAW, ignore: “{p['quote']}”")
+            print(f"- {p['text']}\n  {p['label']}: “{p['quote']}”" if p["status"] in FOUND
+                  else f"- NOT PROVED, ignore: “{p['quote']}”")
         if result["missing"]:
             print(f"\nLeft open: {result['missing']}")
     elif command == "search" and rest:
@@ -38,4 +45,4 @@ def main(argv: list[str]):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:])
+    main()

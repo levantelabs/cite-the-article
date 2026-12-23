@@ -5,15 +5,19 @@ from pathlib import Path
 
 import anthropic
 from fastapi import FastAPI, HTTPException
-from fastapi.responses import FileResponse
+from fastapi.exceptions import RequestValidationError
+from fastapi.responses import FileResponse, JSONResponse
 from pydantic import BaseModel, Field
+from starlette.middleware.trustedhost import TrustedHostMiddleware
 
 from .answer import NoAnswer, ask, law_text, show
-from .examples import examples
+from .examples import SHOWN, examples
 from .law import check_quote, label, parse_source
 from .search import search
 
 app = FastAPI(title="Cite the Article")
+# Without this, a web page could point its own domain at this computer and spend your API credit.
+app.add_middleware(TrustedHostMiddleware, allowed_hosts=["127.0.0.1", "localhost"])
 PAGE = Path(__file__).with_name("page.html")
 log = logging.getLogger("cite")
 
@@ -27,6 +31,12 @@ class Quote(BaseModel):
     quote: str = Field(max_length=5000)
 
 
+@app.exception_handler(RequestValidationError)
+def not_valid(request, error):
+    # FastAPI's own reply repeats the input, and fails if that input has broken characters.
+    return JSONResponse({"detail": "Use 3 to 500 characters for a question, and up to 5,000 for a quote."}, 422)
+
+
 def has_key() -> bool:
     return bool(os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_AUTH_TOKEN"))
 
@@ -38,7 +48,7 @@ def page():
 
 @app.get("/api/start")
 def start():
-    return {"can_answer": has_key(), "examples": examples()}
+    return {"can_answer": has_key(), "examples": examples(), "shown": len(SHOWN)}
 
 
 @app.post("/api/ask")
@@ -71,4 +81,5 @@ def law(source: str):
 @app.post("/api/check")
 def verify(body: Quote):
     found = check_quote(body.source, body.quote)
-    return {"status": found.status, "source": found.source, "label": label(found.source), "spans": found.spans}
+    return {"status": found.status, "source": found.source, "label": label(found.source), "spans": found.spans,
+            "amended": found.amended}

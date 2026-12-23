@@ -17,6 +17,7 @@ from .search import search
 
 MODEL = os.environ.get("CITE_MODEL", "claude-opus-5-6")
 PASSAGES = 14
+FOUND = ("exact", "elsewhere")
 CALENDAR = ("aiact:113", "aiact:111")
 
 REWRITE = """You prepare searches over three EU laws: the AI Act, the GDPR and the ePrivacy Directive.
@@ -99,9 +100,9 @@ def check(answer: Answer) -> dict:
         points.append({
             "text": point.text, "quote": point.quote, "status": found.status, "source": found.source,
             "label": label(found.source), "amended": found.amended, "spans": found.spans,
-            "article": parse_source(found.source)[0] if found.status != "missing" else None,
+            "article": parse_source(found.source)[0] if found.status in FOUND else None,
         })
-    backed = [p for p in points if p["status"] != "missing"]
+    backed = [p for p in points if p["status"] in FOUND]
     verdict = answer.verdict
     if verdict != "not_in_texts" and not backed:
         verdict = "unproven"  # an answer with no quote that holds is not shown as an answer

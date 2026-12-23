@@ -14,4 +14,4 @@ out. Consolidated texts are for reference. Only the Official Journal of the Euro
 **Word vectors:** [WordLlama](https://github.com/dleemiller/WordLlama) by Lee Miller, MIT License. It is installed as a
 dependency and not copied here. Its vectors were trained from the token embeddings of open LLMs.
 
-**Other dependencies** are installed from PyPI under their own licences; see `requirements.txt`.
+**Other dependencies** are installed from PyPI under their own licences; see `pyproject.toml`.

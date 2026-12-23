@@ -2,31 +2,29 @@
 
 Ask a question about the EU AI Act, the GDPR or the ePrivacy Directive in plain words, and get an answer with the exact paragraph behind it. **Code checks every quote against the law before you see it, word by word.**
 
-It uses the AI Act as amended in July 2026, when several deadlines moved. If the three laws do not answer a question, it says so.
+It uses the AI Act as amended in July 2026, when several deadlines moved. If the three laws do not answer a question, it says so. I built it because models already sound right about these laws, and sounding right is not enough when someone has to act on the answer.
 
 **[Try it](#try-it) · [Does it work?](#does-it-work) · [How it works](#how-it-works) · [Use it from Claude](#use-it-from-claude)**
 
-![On the left, a question about AI in hiring and its answer. On the right, Article 113 of the AI Act with the quoted date highlighted](docs/img/answer.png)
+![An answer about AI in hiring, next to Article 113 of the AI Act. Changing 2027 to 2028 in the quote turns its mark from "Word for word" to "Not in the law"](docs/img/quote-check.gif)
 
 ## Try it
 
-No key and no account. Six questions come with real answers from Claude Opus 5.6.
+No key and no account. It comes with 68 questions already answered by Claude Opus 5.6.
 
 ```bash
 git clone https://github.com/levantelabs/cite-the-article.git
 cd cite-the-article
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-python -m cite
+pip install -e .
+cite
 ```
 
-It opens at http://127.0.0.1:8650. To ask your own questions, set `ANTHROPIC_API_KEY` first. Without a key, your own questions only return the closest passages.
+It opens at http://127.0.0.1:8650. To ask your own questions, set `ANTHROPIC_API_KEY` first. Without a key, your own questions only return the closest passages, which often miss.
 
 ## Three things to try
 
-**Change a word in a quote.** The quotes can be edited. Turn 2026 into 2028 and the page tells you at once that the law does not say that. Plain code does this check, so no model marks its own work.
-
-<img src="docs/img/changed-quote.png" width="640" alt="A quote with the year changed to 2028, marked in red as not in the law">
+**Change a word in a quote**, as in the picture above. Turn 2027 into 2028 and the page tells you at once that the law does not say that. Plain code does this check, so no model marks its own work.
 
 **Ask for a rule that does not exist.** Many people believe the GDPR sets a number of years for keeping CVs. It does not.
 
@@ -43,13 +41,13 @@ I wrote 68 questions and the paragraph that answers each one. I used 16 to build
 | Cites the right provision | 36 → 38 of 40 | 38 → 40 of 40 | 38 → 40 of 40 |
 | Right about what changed in 2026 | **3 → 10 of 10** | 8 → 10 of 10 | 8 → 10 of 10 |
 | Says so when the laws have no answer | 5 → 11 of 12 | 9 → 10 of 12 | 12 → 12 of 12 |
-| Quotes with words that are not in the law | 4 of 36 → 0 of 138 | 13 of 84 → 0 of 162 | 12 of 127 → 0 of 188 |
+| Quotes with words that are not in the law | 3 of 36 → 0 of 138 | 10 of 84 → 0 of 162 | 12 of 127 → 0 of 188 |
 
 What I take from this:
 
 - **Large models already know these laws well.** Opus names the right article from memory almost every time; the four misses in its column are two answers with the wrong point number or none. What the tool adds there is proof.
 - **The smallest model gains the most.** It goes from 3 to 10 on the 2026 changes.
-- **From memory, 9% to 15% of the quotes contain words the law does not say**, often under a right answer. That is the hardest error to spot, because it looks like proof.
+- **False quotes gather where the law has just changed.** From memory, Opus got 9 of 26 quotes wrong on the 2026 changes and 3 of 101 on everything else. Many look like the old text, or close to the new one, under a right answer. That is hard to spot, because it looks like proof.
 
 **What the numbers do not show.** I wrote both the questions and the answer key, and no lawyer has reviewed them. The set is small. The answers came from Claude Code sessions given the same instructions and passages as the app, about 34 questions at a time; the app's own API calls have only been tested with a stand-in for Claude.
 
@@ -67,19 +65,19 @@ flowchart LR
     C -->|not found| X[Marked: not in the law]
 ```
 
-- **The rewrite matters most.** No article says "cookies on a phone"; the law says "terminal equipment". Searching with the question alone puts the right paragraph in the 14 passages Claude reads for 21 of 40 questions. With the rewrite, it does for 38 to 40.
-- **Search by meaning added almost nothing once the rewrite was there:** one question more or less, depending on the model. It stays because it needs no server and costs 16 MB.
-- **The AI Act's calendar always travels with it.** An early test got a rule right and its date wrong, so the two articles with the dates are added whenever that law comes up.
+- **The rewrite matters most.** No article says "cookies on a phone"; the law says "terminal equipment". With the question alone, the right paragraph is among the 14 passages found for 21 of 40 questions. With the rewrite, for 36 to 38.
+- **Search by meaning did not earn its place in this test.** Once the question is rewritten, adding it to word search finds one more for Sonnet and Opus, and two fewer for Haiku. It is still there because 40 questions are too few to settle it.
+- **The AI Act's calendar always travels with it.** An early test got a rule right and its date wrong, so the two articles with the dates are added whenever that law comes up. That takes the search to between 38 and 40 of 40.
 - **An answer with no quote that holds is not shown.** The page says it could not be proved.
 
 Python, FastAPI, NumPy and the Claude API. Search runs on your computer, with no vector database.
 
 ## Use it from Claude
 
-The same law as three tools for Claude Code: search, read an article, verify a quote. No API key needed. Run this inside the project folder, with the environment active:
+The same law as three tools for Claude Code: search, read an article, verify a quote. No API key needed. Run this once, with the environment active, and it works from any project:
 
 ```bash
-claude mcp add cite-the-article -- "$(which python)" -m cite mcp
+claude mcp add --scope user cite-the-article -- "$(which cite)" mcp
 ```
 
 Then ask Claude: *"Does our cookie banner need consent for analytics? Check it with cite-the-article."*
@@ -87,7 +85,7 @@ Then ask Claude: *"Does our cookie banner need consent for analytics? Check it w
 ## Limits
 
 - **This is not legal advice.** Consolidated texts are for reference; only the Official Journal is binding.
-- The check proves that the words are in the law. It does not prove that they support the claim next to them. You still have to read them.
+- The check proves that the words are in the law. It does not prove that they support the claim next to them, or that no exception follows. You still have to read them.
 - The short answer above the quotes is Claude's own summary, and nothing checks it word by word.
 - Only three laws: no recitals, national laws, court rulings or guidance. A real case usually needs some of those.
 - The AI Act is the version of 27 July 2026. A later change will not appear until the text is updated.

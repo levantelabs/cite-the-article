@@ -12,7 +12,7 @@ from datetime import date
 from pathlib import Path
 
 from cite.answer import ANSWER, PASSAGES, Answer, ask, check, find, prompt
-from cite.law import MIN_QUOTE, check_quote, parse_source
+from cite.law import MIN_QUOTE, check_quote, normal, parse_source
 from cite.search import search
 
 HERE = Path(__file__).resolve().parent
@@ -72,7 +72,7 @@ def export(name: str):
 
 def real(source: str, quote: str) -> bool:
     """Are the words in the law? A quote shortened with "..." is fair if every part is there."""
-    parts = [p for p in re.split(r"\.\.\.|…|\[[^\]]*\]", quote) if len(p.strip()) >= MIN_QUOTE] or [quote]
+    parts = [p for p in re.split(r"\.\.\.|…|\[[^\]]*\]", quote) if len(normal(p)) >= MIN_QUOTE] or [quote]
     return all(check_quote(source, p).status != "missing" for p in parts)
 
 

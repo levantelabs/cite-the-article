@@ -20,7 +20,9 @@ button { font:inherit; cursor:pointer }
 form button { background:var(--ink); color:#fff; border:0; border-radius:6px; padding:0 20px; font-weight:600 }
 form button:disabled { opacity:.5; cursor:default }
 :focus-visible { outline:3px solid #86b3e8; outline-offset:2px }
-.examples { display:flex; flex-wrap:wrap; gap:6px; margin:12px 0 24px }
+.examples { display:flex; flex-wrap:wrap; gap:6px; margin:12px 0 8px }
+#more { margin-bottom:6px; font-size:14px; color:var(--soft) } #more summary { cursor:pointer } #out { margin-top:24px }
+.back { display:none; margin:10px 0 0; font-size:14px } .short { color:var(--soft); font-weight:600 }
 .examples button { background:none; border:1px solid var(--line); border-radius:6px; padding:4px 9px; font-size:13.5px; text-align:left; color:var(--soft) }
 .examples button:hover { border-color:#9aa39f; color:var(--ink) }
 .examples button[aria-pressed=true] { background:#fff; border-color:var(--ink); color:var(--ink) }
@@ -52,7 +54,7 @@ mark { background:var(--mark); color:inherit; padding:2px 0; box-decoration-brea
 .empty { color:var(--soft); max-width:44ch }
 .small { color:var(--soft); font-size:13px; margin-top:30px; max-width:62ch }
 a { color:inherit }
-@media (max-width:860px) { main { display:block; height:auto } .ask, .law { padding:22px 18px 32px; overflow:visible }
+@media (max-width:860px) { main { display:block; height:auto } .ask, .law { padding:22px 18px 32px; overflow:visible } .back { display:inline-block }
   .law { border-left:0; border-top:1px solid var(--line) } }
 </style>
 </head>
@@ -63,6 +65,8 @@ a { color:inherit }
     <p class="sub">Ask about the EU AI Act, the GDPR or the ePrivacy Directive.</p>
     <form><input name="q" aria-label="Your question" placeholder="Can my boss read my work chats with AI?" maxlength="500" required minlength="3"><button>Ask</button></form>
     <div class="examples" id="examples"></div>
+    <details id="more"><summary></summary><div class="examples"></div></details>
+    <p class="hint" id="nokey" hidden>Without an API key, these saved questions have answers. Your own only get the closest passages.</p>
     <div id="out" aria-live="polite"></div>
     <p class="small">Texts: © European Union, EUR-Lex, consolidated versions, CC BY 4.0, split into paragraphs. Only the Official Journal is legally binding. This is not legal advice. The examples were answered on 23 December 2026.</p>
   </section>
@@ -81,7 +85,7 @@ const get = async (url, body) => {
 };
 const day = iso => new Date(iso + "T00:00").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 
-async function openLaw(source, spans) {
+async function openLaw(source, spans, jump) {
   const mine = ++opened, id = source.split("(")[0];
   let a;
   try { a = cache[id] ||= await get("/api/law/" + id) } catch (e) { law.replaceChildren(el("p", "empty", e.message)); return }
@@ -91,6 +95,8 @@ async function openLaw(source, spans) {
   const line = el("p", "", `${a.law_name}. Text as of ${day(a.as_of)}. `); line.append(link);
   head.append(line, el("h3", "", `${a.ref}. ${a.title}`));
   if (a.lines.some(l => l.amended)) head.append(el("p", "key", `Added or changed by ${a.amended_by[0]}, July 2026`));
+  const back = el("button", "where back", "Back to the answer"); back.type = "button";
+  back.onclick = () => (document.querySelector(".point.on") || out).scrollIntoView({ block: "center" }); head.append(back);
   const text = el("div", "legal");
   let before = "";
   a.lines.forEach((l, i) => {
@@ -106,34 +112,36 @@ async function openLaw(source, spans) {
   law.replaceChildren(head, text);
   const first = text.querySelector("mark");
   law.scrollTop = 0;
-  if (first && innerWidth > 860) law.scrollTop = first.getBoundingClientRect().top - law.getBoundingClientRect().top - innerHeight * .3;
+  if (innerWidth <= 860) { if (jump) (first || law).scrollIntoView({ block: first ? "center" : "start" }) }
+  else if (first) law.scrollTop = first.getBoundingClientRect().top - law.getBoundingClientRect().top - innerHeight * .3;
 }
 
 function pointCard(p) {
   const li = el("li", "point"), quote = el("blockquote", "", p.quote), foot = el("div", "foot");
-  const where = el("button", "where", p.label), state = el("span"), original = p.quote;
+  const where = el("button", "where", p.label), state = el("span"), changed = el("span", "changed", "Changed in July 2026"), original = p.quote;
   where.type = "button";
   quote.contentEditable = "plaintext-only"; quote.spellcheck = false;
   quote.setAttribute("role", "textbox"); quote.setAttribute("aria-label", "Quote, editable to test the check");
-  const say = (status, spans) => {
-    state.className = status === "missing" ? "missing" : "exact";
-    state.textContent = status === "missing" ? "Not in the law" : "Word for word";
-    p.now = status === "missing" ? null : spans;
+  const say = ({ status, spans, source, label, amended }) => {
+    const found = status === "exact" || status === "elsewhere";
+    state.className = found ? "exact" : status;
+    state.textContent = { missing: "Not in the law", short: "Too short to check" }[status] || "Word for word";
+    where.textContent = label; changed.hidden = !(found && amended);
+    p.now = { source: found ? source : p.source, spans: found ? spans : null };
   };
-  const select = (scroll = true) => {
+  const select = jump => {
     document.querySelectorAll(".point.on").forEach(n => n.classList.remove("on")); li.classList.add("on");
-    if (scroll) openLaw(p.source, p.now);
+    openLaw(p.now.source, p.now.spans, jump === true);
   };
-  say(p.status, p.spans);
-  li.append(el("p", "", p.text), quote, foot); foot.append(where, state);
-  if (p.amended) foot.append(el("span", "changed", "Changed in July 2026"));
+  say(p);
+  li.append(el("p", "", p.text), quote, foot); foot.append(where, state, changed);
   let timer;
   quote.oninput = () => { clearTimeout(timer); timer = setTimeout(async () => {
-    try { const r = await get("/api/check", { source: p.source, quote: quote.textContent }); say(r.status, r.spans); select() } catch (e) { state.textContent = e.message }
+    try { const r = await get("/api/check", { source: p.source, quote: quote.textContent }); say(r); select() } catch (e) { state.textContent = e.message }
   }, 250) };
   quote.onblur = () => { if (!quote.textContent.trim()) { quote.textContent = original; quote.oninput() } };
   quote.onclick = () => { if (!li.classList.contains("on")) select() };
-  li.onclick = e => { if (e.target !== quote) select() };
+  li.onclick = e => { if (e.target !== quote) select(true) };
   li.select = select;
   return li;
 }
@@ -144,7 +152,7 @@ function render(r) {
     out.append(el("p", "answer", "Without an API key this page searches the law but does not write answers. These passages share the most words or meaning with your question, and may not answer it."));
     const list = el("ol");
     r.passages.forEach(p => { const li = el("li", "point"), f = el("div", "foot"), b = el("button", "where", p.label); b.type = "button"; f.append(b);
-      li.append(el("blockquote", "", p.text.length > 260 ? p.text.slice(0, 260) + "…" : p.text), f); li.onclick = () => { list.querySelectorAll(".on").forEach(n => n.classList.remove("on")); li.classList.add("on"); openLaw(p.id) }; list.append(li) });
+      li.append(el("blockquote", "", p.text.length > 260 ? p.text.slice(0, 260) + "…" : p.text), f); li.onclick = e => { list.querySelectorAll(".on").forEach(n => n.classList.remove("on")); li.classList.add("on"); openLaw(p.id, null, e.isTrusted) }; list.append(li) });
     out.append(list); list.firstChild?.click(); return;
   }
   if (r.verdict === "not_in_texts" || r.verdict === "unproven") {
@@ -162,7 +170,7 @@ function render(r) {
   list.firstChild?.select();
 }
 
-const press = b => document.querySelectorAll("#examples button").forEach(n => n.setAttribute("aria-pressed", n === b));
+const press = b => document.querySelectorAll(".examples button").forEach(n => n.setAttribute("aria-pressed", n === b));
 $("form").onsubmit = async e => {
   e.preventDefault();
   const q = e.target.q.value.trim(), button = e.target.querySelector("button"), mine = ++turn;
@@ -172,7 +180,8 @@ $("form").onsubmit = async e => {
   finally { button.disabled = false }
 };
 get("/api/start").then(s => {
-  s.examples.forEach((x, i) => { const b = el("button", "", x.question); b.type = "button"; b.onclick = () => { turn++; press(b); render(x) }; $("#examples").append(b); if (!i) b.click() });
+  s.examples.forEach((x, i) => { const b = el("button", "", x.question); b.type = "button"; b.onclick = () => { turn++; press(b); render(x) }; $(i < s.shown ? "#examples" : "#more .examples").append(b); if (!i) b.click() });
+  $("#more summary").textContent = `${s.examples.length - s.shown} more answered questions`; $("#nokey").hidden = s.can_answer;
 }).catch(e => out.append(el("p", "missing", e.message)));
 </script>
 </body>

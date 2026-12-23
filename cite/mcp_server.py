@@ -1,6 +1,6 @@
 """The same law, for Claude itself: three tools over MCP. Claude does the reasoning, so no key is needed.
 
-claude mcp add cite-the-article -- python -m cite mcp
+claude mcp add cite-the-article -- "$(which cite)" mcp
 """
 from mcp.server import MCPServer
 from mcp.server.mcpserver.exceptions import ToolError
@@ -39,7 +39,9 @@ def read_article(source: str) -> dict:
 def verify_quote(source: str, quote: str) -> dict:
     """Check that a quote is in the law word for word, and where. Exact matching, no model."""
     found = check_quote(source, quote)
-    meaning = {"exact": "The words are there.", "missing": "These words are not in that article.",
-               "elsewhere": "The words are in this article, but at the reference given here."}
+    meaning = {"exact": "The words are there.",
+               "elsewhere": "The words are in the law, but at the reference given here.",
+               "missing": "These words are in none of the three laws.",
+               "short": "Too short to check. Give a longer run of words."}
     return {"status": found.status, "source": found.source, "citation": label(found.source),
             "meaning": meaning[found.status]}

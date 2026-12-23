@@ -48,9 +48,18 @@ def test_sources():
     ("gdpr:33(1)", QUOTE.upper().replace(" ", "  "), "exact"),
     ("gdpr:33(2)", QUOTE, "elsewhere"),
     ("gdpr:33(1)", QUOTE.replace("72", "48"), "missing"),
-    ("gdpr:34(1)", QUOTE, "missing"),
-    ("gdpr:33(1)", "72 hours", "missing"),  # too short to prove anything
-    ("gdpr:999", QUOTE, "missing"),
+    ("gdpr:34(1)", QUOTE, "elsewhere"),
+    ("gdpr:999", QUOTE, "elsewhere"),
+    ("aiact:113", "2 December 2027", "short"),
+    # Cut inside a word or a number, these would say something the law does not.
+    ("gdpr:4", "lawful destruction, loss, alteration, unauthorised disclosure of", "missing"),
+    ("aiact:20", "compliance and of any relevant corrective action taken", "missing"),
+    ("aiact:99(3)", "administrative fines of up to EUR 35 000 0", "missing"),
+    ("aiact:99(3)", "administrative fines of up to EUR 35 000", "missing"),
+    ("aiact:113", "It shall apply from 2 August 202", "missing"),
+    # Copied from the page with the letter of the point.
+    ("gdpr:22(2)", "if the decision: (a) is necessary for entering into, or performance of, a contract", "exact"),
+    ("gdpr:22(2)", "if the decision: (b) is necessary for entering into, or performance of, a contract", "missing"),
 ])
 def test_quote_check(source, quote, status):
     assert check_quote(source, quote).status == status
@@ -60,6 +69,10 @@ def test_highlight_covers_the_quote():
     found = check_quote("gdpr:33(1)", QUOTE)
     (line, start, end), = found.spans
     assert load()["by_article"]["gdpr:33"]["lines"][line]["text"][start:end] == QUOTE
+
+
+def test_a_misplaced_quote_gets_its_real_place():
+    assert check_quote("aiact:5(1)", QUOTE).source == "gdpr:33(1)"
 
 
 def test_search():
@@ -111,7 +124,7 @@ def test_a_cut_reply_is_an_error():
 
 def test_examples_hold_up():
     shown = examples()
-    assert {e["verdict"] for e in shown} >= {"answered", "not_in_texts"}
+    assert len(shown) == 68 and {e["verdict"] for e in shown[:6]} == {"answered", "not_in_texts"}
     assert all(p["status"] == "exact" for e in shown for p in e["points"])
 
 
@@ -119,7 +132,7 @@ def test_examples_hold_up():
 def page(monkeypatch):
     monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
     monkeypatch.delenv("ANTHROPIC_AUTH_TOKEN", raising=False)
-    return TestClient(web.app)
+    return TestClient(web.app, base_url="http://localhost")
 
 
 def test_page_works_without_a_key(page):
@@ -130,6 +143,15 @@ def test_page_works_without_a_key(page):
     assert page.get("/api/law/gdpr:33").json()["ref"] == "Article 33"
     assert page.get("/api/law/gdpr:999").status_code == 404
     assert page.post("/api/check", json={"source": "gdpr:33(1)", "quote": QUOTE}).json()["status"] == "exact"
+
+
+def test_page_answers_only_to_this_computer(page):
+    assert page.get("/api/start", headers={"Host": "evil.example"}).status_code == 400
+
+
+def test_broken_characters_do_no_harm(page):
+    body = b'{"question": "How long \\ud800 can they keep it?"}'
+    assert page.post("/api/ask", content=body, headers={"Content-Type": "application/json"}).status_code == 422
 
 
 def test_page_says_why_it_failed(page, monkeypatch):

@@ -43,6 +43,7 @@ SPLIT_OVER = 1100
 
 def clean(text: str) -> str:
     text = text.replace("\xa0", " ").replace("\u200b", "")
+    text = re.sub(r"[►▼◄][A-Z]?\d*", "", text)  # correction marks inside a sentence
     text = re.sub(r"\s+", " ", text)
     text = re.sub(r"\(\s+\d{1,2}\)|\(\s*\)", "", text)  # footnote numbers
     return re.sub(r"\s+([,.;:)])", r"\1", text).strip()
@@ -50,6 +51,10 @@ def clean(text: str) -> str:
 
 def classes(node) -> list[str]:
     return node.get("class") or []
+
+
+# EUR-Lex prints this annex's title as its first line of text instead of as a title.
+TITLES = {"aiact:annex-XIV": "Codes, categories and types of AI systems for notified bodies"}
 
 
 class Reader:
@@ -128,7 +133,7 @@ def read_law(key: str) -> list[dict]:
         annex = node["id"].startswith("anx")
         if annex:
             heads = node.find_all("p", class_=re.compile("^title-annex"))
-            title = clean(" ".join(h.get_text() for h in heads[1:]))
+            title = clean(" ".join(h.get_text() for h in heads[1:])) or TITLES.get(f"{key}:annex-{number}", "")
             for h in heads:
                 h.extract()
         else:
