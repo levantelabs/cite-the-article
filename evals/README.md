@@ -40,7 +40,7 @@ With the rewrites and without those two articles, words alone find 38 (Haiku), 3
 
 ## Read the numbers with these limits
 
-- **One author.** The same person wrote the tool, the questions and the key. No lawyer has checked them.
+- **One source.** The tool, the questions and the key were all made with Claude. A separate review compared 22 keys with the law and found none wrong, but it was also done by Claude. No lawyer has checked them.
 - **Not the app's own path.** Each model answered as a Claude Code agent, about 34 questions per sitting, from exactly the prompts the app builds. `python -m evals.run api NAME` runs the real path, one question at a time. It has not been run yet.
 - **The false quotes from memory are concentrated.** On the 10 questions about the 2026 changes: Haiku 2 of 6, Sonnet 8 of 19, Opus 9 of 26. On the other 30: 1 of 30, 2 of 65, 3 of 101.
 - **The checker was corrected after measuring.** An outside review found that it accepted quotes cut in the middle of a word ("lawful" from "unlawful") and rejected some that included a point's letter. Both are fixed and tested. All saved answers were marked again: the results with the tool did not change, and the false quotes from memory fell from 4, 13 and 12 to 3, 10 and 12.

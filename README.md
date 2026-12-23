@@ -2,7 +2,7 @@
 
 Ask a question about the EU AI Act, the GDPR or the ePrivacy Directive in plain words, and get an answer with the exact paragraph behind it. **Code checks every quote against the law before you see it, word by word.**
 
-It uses the AI Act as amended in July 2026, when several deadlines moved. If the three laws do not answer a question, it says so. I built it because models already sound right about these laws, and sounding right is not enough when someone has to act on the answer.
+It uses the AI Act as amended in July 2026, when several deadlines moved. If the three laws do not answer a question, it says so. I built it with Claude Code, because models already sound right about these laws, and sounding right is not enough when someone has to act on the answer.
 
 **[Try it](#try-it) · [Does it work?](#does-it-work) · [How it works](#how-it-works) · [Use it from Claude](#use-it-from-claude)**
 
@@ -34,7 +34,7 @@ It opens at http://127.0.0.1:8650. To ask your own questions, set `ANTHROPIC_API
 
 ## Does it work?
 
-I wrote 68 questions and the paragraph that answers each one. I used 16 to build the tool. The other 52 were fixed before measuring: 40 have an answer in the laws and 12 do not. Each model answered them twice, from memory and with the passages this tool finds.
+There are 68 questions, each with the paragraph that answers it. 16 were used to build the tool. The other 52 were fixed before measuring: 40 have an answer in the laws and 12 do not. Each model answered them twice, from memory and with the passages this tool finds.
 
 | 52 test questions | Haiku 5.5<br>memory → tool | Sonnet 5.6<br>memory → tool | Opus 5.6<br>memory → tool |
 |---|---|---|---|
@@ -49,7 +49,7 @@ What I take from this:
 - **The smallest model gains the most.** It goes from 3 to 10 on the 2026 changes.
 - **False quotes gather where the law has just changed.** From memory, Opus got 9 of 26 quotes wrong on the 2026 changes and 3 of 101 on everything else. Many look like the old text, or close to the new one, under a right answer. That is hard to spot, because it looks like proof.
 
-**What the numbers do not show.** I wrote both the questions and the answer key, and no lawyer has reviewed them. The set is small. The answers came from Claude Code sessions given the same instructions and passages as the app, about 34 questions at a time; the app's own API calls have only been tested with a stand-in for Claude.
+**What the numbers do not show.** The questions and the answer key were written with Claude, as the tool was, and no lawyer has reviewed them. The set is small. The answers came from Claude Code sessions given the same instructions and passages as the app, about 34 questions at a time; the app's own API calls have only been tested with a stand-in for Claude.
 
 [Every question, every answer and how they were marked →](evals/README.md)
 
